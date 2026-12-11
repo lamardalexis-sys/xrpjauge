@@ -1,15 +1,6 @@
 {
   "series": [
     {
-      "d": "2026-06-14",
-      "c": 1.1854,
-      "o": 1.1502,
-      "h": 1.1869,
-      "l": 1.1265,
-      "s50": 1.3232,
-      "s200": null
-    },
-    {
       "d": "2026-06-15",
       "c": 1.2374,
       "o": 1.1853,
@@ -1348,7 +1339,7 @@
       "h": 1.1047,
       "l": 1.0301,
       "s50": 1.3549,
-      "s200": 1.2645
+      "s200": null
     },
     {
       "d": "2026-11-11",
@@ -1613,12 +1604,21 @@
     },
     {
       "d": "2026-12-10",
-      "c": 0.7964,
+      "c": 0.7802,
       "o": 0.8146,
       "h": 0.818,
-      "l": 0.7933,
-      "s50": 1.0412,
-      "s200": 1.1906
+      "l": 0.7761,
+      "s50": 1.0409,
+      "s200": 1.1905
+    },
+    {
+      "d": "2026-12-11",
+      "c": 0.7823,
+      "o": 0.7803,
+      "h": 0.7859,
+      "l": 0.7721,
+      "s50": 1.0303,
+      "s200": 1.1877
     }
   ],
   "levels": {
@@ -1646,8 +1646,8 @@
     ]
   },
   "version": 4,
-  "updated_at": "2026-12-10T19:35:39+00:00",
-  "score": 50.6,
+  "updated_at": "2026-12-11T10:10:52+00:00",
+  "score": 38.8,
   "zone": "vigilance",
   "zone_label": "Vigilance",
   "weights": {
@@ -1662,56 +1662,56 @@
   },
   "components": {
     "trend": 80.0,
-    "momentum": 42.1,
-    "leverage": 55.6,
-    "volatility": 49.7,
+    "momentum": 12.1,
+    "leverage": 45.8,
+    "volatility": 48.9,
     "liquidity": 0.0,
     "sentiment": 95.0,
-    "events": 50.0,
-    "news": 17.8
+    "events": 0.0,
+    "news": 19.2
   },
   "details": {
     "trend": {
       "xrp": {
-        "sma200": 1.1906,
-        "dist_sma200_pct": -33.11,
-        "sma50": 1.0412,
-        "dist_sma50_pct": -23.51
+        "sma200": 1.1877,
+        "dist_sma200_pct": -34.13,
+        "sma50": 1.0303,
+        "dist_sma50_pct": -24.07
       },
       "btc": {
-        "sma200": 70131.4365,
-        "dist_sma200_pct": -32.45,
-        "sma50": 66366.412,
-        "dist_sma50_pct": -28.62
+        "sma200": 69977.134,
+        "dist_sma200_pct": -32.96,
+        "sma50": 65668.202,
+        "dist_sma50_pct": -28.57
       },
-      "xrp_btc_ratio_sats": 1681,
-      "xrp_vs_btc_30d_pct": 17.43
+      "xrp_btc_ratio_sats": 1668,
+      "xrp_vs_btc_30d_pct": 17.3
     },
     "momentum": {
-      "change_7d_pct": -6.23,
-      "change_30d_pct": -24.52,
-      "rvol_7d_pct": 121.7,
-      "rvol_30d_pct": 80.2,
-      "volume_vs_30d": 0.85
+      "change_7d_pct": 6.46,
+      "change_30d_pct": -25.57,
+      "rvol_7d_pct": 54.1,
+      "rvol_30d_pct": 81.1,
+      "volume_vs_30d": 0.55
     },
     "leverage": {
-      "funding_pct_8h": 0.0041,
+      "funding_pct_8h": 0.0037,
       "funding_avg7d_pct_8h": -0.0002,
-      "oi_change_7d_pct": -14.16,
-      "long_short_ratio": 2.5,
-      "liq_long_share_pct": 86.4,
-      "liq_total_usd": 392484
+      "oi_change_7d_pct": -15.37,
+      "long_short_ratio": 2.3,
+      "liq_long_share_pct": 60.7,
+      "liq_total_usd": 317427
     },
     "volatility": {
-      "btc_dvol": 72.4,
-      "btc_dvol_avg30": 55.4,
-      "vix": 26.04,
-      "vix_avg": 23.17
+      "btc_dvol": 71.7,
+      "btc_dvol_avg30": 56.3,
+      "vix": 26.75,
+      "vix_avg": 23.47
     },
     "liquidity": {
-      "stablecoins_7d_pct": 0.17,
-      "stablecoins_usd_bn": 280.8,
-      "btc_dominance_pct": 54.25
+      "stablecoins_7d_pct": 0.37,
+      "stablecoins_usd_bn": 280.5,
+      "btc_dominance_pct": 54.97
     },
     "whales": {
       "log": [],
@@ -1732,23 +1732,15 @@
         "accounts": [],
         "auto_richlist": false,
         "tracked": 0,
-        "updated_at": "2026-12-10T19:35:39+00:00"
+        "updated_at": "2026-12-11T10:10:52+00:00"
       }
     },
     "sentiment": {
       "fear_greed": 5,
-      "fear_greed_change_7d": -8
+      "fear_greed_change_7d": -1
     },
     "events": {
-      "upcoming": [
-        {
-          "name": "Fed — décision FOMC",
-          "date": "2026-12-09",
-          "impact": 3,
-          "days": -1.8,
-          "score": 50.0
-        }
-      ]
+      "upcoming": []
     },
     "news": {
       "llm": null,
@@ -1756,102 +1748,198 @@
         {
           "key": "trump",
           "label": "Trump / Maison-Blanche",
-          "score": 13.0,
-          "tone_24h": -2.04,
-          "tone_7d": -0.85,
+          "score": 30.6,
+          "tone_24h": null,
+          "tone_7d": null,
           "vol_ratio": null,
-          "lex": 0.0,
+          "lex": 30.6,
           "ai": null,
           "headlines": [
             {
-              "t": "Trump on executive order targeting juvenile offenders",
-              "src": "Modern Ghana",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wQV94UUt5TlRpN0ZXbFBlQi05bDB1TFpsSWIxUmNKU3VvM0RKdUZORmMxeEhfZjIwMG9IS3hCUVdpVHlka3ZkamdnNElmSGhsWl83Umg2MngwaEdtWE9Z0gFcQVVfeXFMTnZ3a1o3bDdJTlJnemtLSTF2Y2FQYlZ6YURlLVA3R2FTOVRjdWZQSXQ2TGRwMkZKdmZUa3FGbUJXbkRQYWFBTDBMNW9kMVFsMEpNcUFGSmJxWlFkTDM?oc=5",
-              "age_h": 0.4
+              "t": "Sen. Rand Paul Blasts Trump’s Iran War and Tariffs as Americans Face Higher Gas and Consumer Prices: ‘We",
+              "src": "Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbVloV2tGTVZJbkdmUEpvY2M2ZmdPWEhkNjFCNnluMzRLQzNXLXl2OEVXREZXcWt4b1A2STZPRXlYZllxX1Q1eHlGVlYyVF92VGJlanU0UXN3VlloMUZMVGVKaTJrVUplRjFoODBwYjM1eDNHaGRlWWkyX0ZhUlpIeUIwSlc2TVVzZGhRVllqbm5JU1hzMHZVMnJ0WmVxaVJ2WDVBNklsa1NDQWtKck1nTU82QVJHRVhYWVdJSThCa2s0aEZ5d2lfM2pUbGt6X3VjWFpiWE5kRmtZLTM1dy1VTFdBU0lCNmVRSkIyWkt6dTBZamdadHVJNFVnSjR2STg?oc=5",
+              "age_h": 0.1
             },
             {
-              "t": "Trump vows a crackdown on violent crime and says killers have 'scrambled' brains",
-              "src": "巴士的報",
-              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORG9aendKQUw0YmJpRkotdGVCc0RfbThwM1dUT2MxQmpRYzc1UzRQRnJoVjczZ2tJUEZ6YkQtbF9JYkd4ZEg5d0tPV0NkQVZFcmptLTRxNlpHLXVoOURjQy1wSmxCMTd6ZnExNkt2eC1lQ0NDZERCQmhfTGtzYUpZbGh6TGxVVEkxN0F5ekNNdExXUjh3WkctSklyYUhieFdYdUhaVFEtYUM5YjBXYjhBaEFZMWlyZ2RXVENXSGZwclNXMVVna3BBQXJn?oc=5",
-              "age_h": 0.4
+              "t": "Trump’s tariffs risk weakening US influence in Africa",
+              "src": "Moneyweb",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeDJvV08zMUNyQ1pxZ2JaTWZUUWNldjQxMWZsdVFKdnVhaU9DVjNaUm52cjVHMkx5U21FcEJQampZVGd2Z2d5TVpPYjY4cXBpMTczNGR3aTdsUWxVbngyUXNEel9TNUJVcmo2X1JtV2FqMDdrNjlnV2FNcHBYYXR4aXUwTVpJX0tXWlI0cldEY0dab3UwaXQzag?oc=5",
+              "age_h": 1.4
             },
             {
-              "t": "Trump signs violent crime order, calls for federal task force in 25 cities",
-              "src": "Fox News",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLVNpamdQZmdrWmFqaGdPcS1sZ3lVUl8wcUNYdUIyMWdSM2p2Y0RJX0tiT0k0aFhOYUxNZS1KbFA2YzZ2UFNYdVprblJydEdCdXAtdXNYaWdjRTFLVUhKbjg4enhvRHBZa284dHZTelFxVFdTNnFraFRkZzVuTVV4dy11OERfZWRPS2ZvWXVVNUExTGVKMGNRQnBQNHZDMi010gGmAUFVX3lxTFBrZ05yZWpmSjF5N2YxTjhFRTRLeF90cFpvWVJrOGdMRGktN3h2VTUySWh0TXVKSHJ4TzluSW0xOVFyczZvZ25pVzJURThfSHYzRG1XYVAwUW11TENlMTNmWWdzWHg2T1MtWXZpZTNwZ0VhejZmMWRmSGM5X3J4MTBneXY3VGlYYzNZWDJ1ZmlvcTJFeWhaSGMyZEI4SV80anplRHZrSnc?oc=5",
-              "age_h": 0.5
+              "t": "Trump Tariffs Eroding US Standing in Global South, Survey Shows",
+              "src": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlY0MGNVeW0xQXF4UTBWc0Y2X2ZuODFub3NEbFlJRXpmbVdyT0RzQWczVEJ5RDNUNF9ucXpScFhwSU9YcVF5UHlCaU1HcmhnV3ZpWVlEY2lOVDFtUUdZTm51VFExY3d3Z3h1dFZsWG9mVWdvRlIzSDJPcHFhUnBXRl80U190R2pRdG5wV1A1UXMzZFBUdEJvZEc3MmZFQktUVU1ONXpaS2pBd1J0VHFPZm4wZw?oc=5",
+              "age_h": 2.3
             },
             {
-              "t": "Dogecoin, Shiba Inu, Pepe or TRUMP: Which Meme Coin Has the Most Upside Going Into 2027?",
-              "src": "24/7 Wall St.",
-              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQW9hRE9Wa296WGRGelhvci03SExBTWpNc1NUS2pyQ3BBQnBrdk5Gb0dhV0h0VVNIV3ByZWh4bUw5VnVmSUxWVEJHazgxQjJ6ZHotUDE4SUlmcTVDX1ZYSndvc3R0OUlXak13dUhDVVNpdDMtREZBRnRGMTR6MXlyMjhSa0NEUzdZS3lFeU41cDJvN25yTmM4RTl2M1RiU0NxRV9UMG9WNW1fZnlodUpyUUJ4enVoTjZOLTFhcW9kWnJGZjFoQ3NLeWs0MHVzR1gzQ3JQZENkTWdGS1E?oc=5",
-              "age_h": 0.5
+              "t": "The Japanese government plans to seek participation in an International Criminal Court group to be established to engage in dialogue with non-parties, including the United States.\n\nThe plan comes as Japan aims to actively join talks with the administration of U.S. President Donald Trump to explore the possibility of lifting U.S. sanctions against The Hague-based institution that are set to take full effect next April.\n\nStory:\nhttps://www.pna.gov.ph/article/japan-seeks-to-join-new-icc-dialogue-group",
+              "src": "Facebook",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM253MGkzR25JSVpCaEFxYWtoVFhLcnlGX1RSbzNfS0RyOXhuNmd1aGd6U1ZsNGhYOHdNcXMxejRCbUdsTW5Vd2ExVHVZbFhpcW9mSDVtT3l5NW8tTURpWlNZbEx1OV8wRG1LS3M1WFhqcVhhRUNnUnF6MmwzTThhZnhGRnZEeC1KRXpGcFM3WGY5bW96Wlp2dkxuLWJubFlybVR6MUZXUEZJTGpINi1DOGlCTlBRUV90VEdvQVlPTEFUdzFxLXVfSzlfWmZsc0dnMi1aaQ?oc=5",
+              "age_h": 2.9
             },
             {
-              "t": "Trump issues executive order on crime after Brooklyn subway killing",
-              "src": "Crain's New York Business",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdk10NlNBWm1oUFN3TmNvS1pudDg4ekNsUTQtQm1WV1F0MGZrM0pMeVdhN2kwVk1hQkswd0o5MjJKemN2VC1hSmFLbXQyNDZ0b1RtQ1J4cUVwaVlGdVZOdTVXU3FOalhXU3h5YW82UmwtMGdYUFJ1WER1TmdidFYtTnB6bFV6NVlJZUxaa3NFN3FocnJ2Yk5ZRVI0elhaZnlEVFZtVQ?oc=5",
-              "age_h": 0.6
+              "t": "Trump seeks adult prosecution of minors for violent crimes in new executive order",
+              "src": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDhXS0ZGbzZFNjh5b1E1VzFWVER1RGNhUTZiUXMzRnd3ZGMyNUZvd2xkMlNkMWJsem1MTENtY2tCS3U3eDI3YjcyaWg0N3hUZ1lDUldzRG44UFlBWm45ZjlCWUxZMkk1c3YwVnNjZWhJRXNrSTJKbjhER2RyUEI2X2dJZmZFMnJxTXhEeGt1dTQ3Tk94VUJzVjRKdjZwU1QxSHpMUU5KNEVBQVBORlBrSGVuWWZ5UXhoVEg4NzJ4NS1xdw?oc=5",
+              "age_h": 3.0
             },
             {
-              "t": "Trump signs order calling on states to partner with feds to reduce violent crime",
-              "src": "Spectrum News",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVF6MlJpbkJGdE83VFc4Y1dZVElwaWdqRmxIOUpMdWlNZEpmMjFQRlN1a3pXVTNid3JhRzNNcmQxX3JxWEdCUzBOWk92U1JoSG5ZWFZiQmFtdTJ6WVVFQlY2TnByVVljTXdYakhGMkJ1NTZkWlJKaGlUOTZOTlJncFUzTTE0R2U4R3d3UXJqc3J5ZlB4M3JsQ1RLZTVaUXo5dGlNTnNEY0xJUE1MY3RsTjdDYVVpQmNOM2lFVXlVbw?oc=5",
-              "age_h": 0.6
+              "t": "Donald Trump Blames the Fed for a $2.3 Trillion Stock Market Hit After Its Latest Hike",
+              "src": "BeInCrypto",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SRmlBQ09hNm1XT2JIM1JOTzlUcVBvWm9QazYyOFdZYnM3b3JuaERzUUxBV1AyZDMtMEF4LV83STJ0eFB5bUVzNUNteTR0TFZUTWlJam5XYTJHOWdmY0NHUmUwWnNnS0xr?oc=5",
+              "age_h": 4.2
             }
           ]
         },
         {
           "key": "russia",
           "label": "Russie / Ukraine / OTAN",
-          "score": 8.9,
+          "score": 23.6,
           "tone_24h": null,
           "tone_7d": null,
           "vol_ratio": null,
-          "lex": 8.9,
+          "lex": 23.6,
           "ai": null,
           "headlines": [
             {
-              "t": "Ukraine war latest: 'We'll see what can be done by tourist season' — Putin leaves timing of Crimean Bridge repairs unclear",
-              "src": "The Kyiv Independent",
-              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSlRzZGVLeFNSQkhUVWZIYjQ1NmZlc1dhcGZKT0Fkb182Rnlqb0xYUzEtd09laEgzdk03TFFVM0RZRFZ4Tk0ycVZ1VV9oN1l2SDREaVJ5dG9COE80dXhTNjJuU3U5alRHb0VLNDhaREpvM001d2xKc2JfM2ZoeHAwR2JNME5UaDFrMkFQbE5ERjd3Q1hzOVJ6c2hWam9TVjZuSmdqM0drNUZzZlBZMmMwRE9FQ2lrUVRXZl9qT0ZYNzRpS0x4SlpLSnJPaGlSNmtadVJRVDY2UGpaMGw4Z1E?oc=5",
-              "age_h": 0.2
+              "t": "At least 7 killed as Russia, Ukraine trade blame over overnight strikes",
+              "src": "Anadolu Ajansı",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaGFYMkY5aDhQT3VfTzlnTG5RV1VoNEFwbEo3clZFQmZDRGh4YW9OSXVBMHhMUXhwcElNek1adW55MGxQY1RDMFF5V2dpMUpUZ0pUQWhOeHJfVFRRQWc1UUJYNkdxLWl1Y0x5U3ExdklwbUM2djA0N0kwT2pCOEJGUmhfM2NyVWtqbXM3Y1hJa1BIV0xmdUYxUlFXNkhVUnE0aEhZRF9FaEFEMm5EU3FPVTBzZE1LTFFncGhScnZ6SWw?oc=5",
+              "age_h": 0.4
             },
             {
-              "t": "Ukraine approves 2027 budget as defense spending hits record",
-              "src": "TVP World",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVzQwUWVvVl9XaUxYX19icFJaeXNPcC1aQWNibGlaaTBaamlkSVBFMnhYaF9EZFpLN1l4cXRfNW13MjRob1VqMWMxVHlGWmRONHczZXRMcGZISi1xMVJOeXZ5M1YzaW9tR0Jtd3N0RTFOZ0tWbXJPb0ZwNHhvTXpUTFhHVU82NF8zOTRiQlBGdExKM3cw?oc=5",
-              "age_h": 0.3
+              "t": "Russian general's Ukraine war claims raise eyebrows at home and abroad",
+              "src": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXBlb0FPMWRJR0t2eEhZSFp2WDdFZDcxcVlkek1HejBvQTdEZlVRYlVfSjB2ejZSYWFlbV9ZZC1VZGZuYklGSjJLd1VHdlZoalM5Tmc5azhTWTJwSlZhaHlwbmVvdUFFSnB1MHRkbEJxUFJVeFFNNVpSNENBTE50ZzdoY0FqMHpGLTZhcVU4VG0yOTZleDJnUUc4ajd2bUtPcVIxR3J2MlhTNmp4LTlIZg?oc=5",
+              "age_h": 0.8
             },
             {
-              "t": "France regrets Russia ‘continues to evade’ engaging in Ukraine talks: Macron",
-              "src": "Arab News",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWFLeG9DVVJZWDFaT0FNNVdDcUV4bVdhdjRlVjZ2MXB2dkFFWW5sb3huZW5JRk5Mb3EtM21nbm9OZWNhQnRubzd0RjNQVVJGUFhRcXBkczE1VW80YV90eThtelJ6RVRvUDNOTXFWYlBJTnRMYnpRaDlIbHhudHJBdC1yT25zd0ZOaGdudEl1QVdaVkd2eUptdS1vazYyRk9mQmVpM19BWG91ZHBpREYtakZR?oc=5",
+              "t": "Russian strikes kill national opera bassist, damage National Opera of Ukraine building, German Embassy",
+              "src": "The Ukrainian Weekly",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORU5SODRHcDhnbWhsMUdaTWwtZ1k2Y2RrNjJLVzZVaUFsc0hPN2U2NVM3V1MwMDBhQnYzOGQtSWVlbXhGZl9fSkZuaVRMbTFYNkJEQ1NfZ094V0YwTXdqYm1vWFoycHlEbkJXWVNEaDI0eThvR1JHUUZQaHRJTTNNeHdKV0JTeDdPSGFBOUJOTmU4ZVZoOGx1d0s1Q0RTeDNoQk5MekZTSGhqbE9wY3ZPWnZQT0FmNjJMOFN0YjBUdWNKQVdvTHBsb2E4VTU5bGVzM3c?oc=5",
               "age_h": 0.9
             },
             {
-              "t": "Why the US Should Scrap Russia-Ukraine Peace Talks",
-              "src": "The National Interest",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOek1LRGlSWmtoTDFTLTFValBVWTFkSGFySmpyck43Qy14Sjlrc2FGN0IzblpNQ3czcUdTbWJ4ZHJRUXEzbzkyTmZtS0NRbnFwaEFITVFKWmZfR0hmZ0NIem5VLTRNX19ZMlpqR1FyOU1SbmU1MXc2TEFWbTYxNlVVNjRROHdMNE1XM3Zn?oc=5",
+              "t": "How Ukraine Gained the Advantage",
+              "src": "Foreign Affairs",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45SmtMczg0cFRScjYxSk5VdUtCUWxXNU1xWEZ4TXBJZTAyM0ZTVm9FVmxndFdNWmxwN2NaV21ianI2aHJHa2xkb1VLMm5IRUllNVhfXzRwX3hrQkpJaUZuT29RX0wzcGFQcHhjTEhlR2loODRTd2c?oc=5",
               "age_h": 1.2
             },
             {
-              "t": "The Ukraine war is among the deadliest in two centuries",
-              "src": "The Economist",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcUR4MWZVaFRvNVdwZmlxR3V2VFVYLW5scEdnV21RNm1LRUhIYTZXYV8xOUxIWXVJb2pNclRPaDBRTlBMSkppMXYzV25lS09WekljY3NZSTBuQlFOQlFpN3kwcFRIYlI0NlRkOUplNlZBSm9Yd0NqWDlYX1BobEg2QWl6UnlzRXBENU9ERHV0eEFFQTdXODgzalEwVFloYVd0Y0RHSl9VOHZWTjQ?oc=5",
-              "age_h": 1.3
+              "t": "Russia is waging ‘covert war’ against the West, top Estonian lawmakers tell RFE/RL",
+              "src": "The Ukrainian Weekly",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR2t0ZVlKSWw5SjktMVF0ZV9MYkxhVS0zV2x3RjA1VTAwUVdQV2dKMUJsc3R6cjZEcXJSaUx1UUhVaUo1QW5pNzRhMmZ3Z1J2ZVByd3dSV1p4STNfSzVPQjVpNnBVTThsLWY0bWZwUDRJcGpRTTd5ZlN5WUptQVBja3NfTHE1ZGNaNF9kSjhqaUM5b0tXT2RhbVRCZE1PWmJ3OHRpLTZNbHk5QVUwNWUwYUlMaDVKdw?oc=5",
+              "age_h": 1.2
             },
             {
-              "t": "How Vladimir Putin’s war is wrecking Russia",
-              "src": "The Economist",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb2FwNGFOX3dDNmFPUWV1OGtBYlljbmVHZFlnUU4waFFpWGEzZVlpUDctbkJtWl9TZzVIRDZPZFpXaE54VDg4QzNwZHlVbEFvWHVkVVVRUjdUdUFTNzh0YU1EeG9NckNOYV80NXU3Ml9jRmt6NDU4MlBEQ0k3Q045NTl3MW51SU8xMFFrSUNPZWdVUQ?oc=5",
-              "age_h": 1.6
+              "t": "UKRAINE: Salesian reflects on support for youth during the war and beyond",
+              "src": "missionnewswire.org",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSElCclVSa3JOWGpZS1NULTRjMng5Y0hJbXJuMEpfT2lZajRDR2I5TkxRNlBwajk5RTNCdFdvcDlHTUpoT2wyajl4LUMwV2NOZ0FjXzZ4M3o5ZWxhbTE3ckZaLUNlZzRMX1J3eUhxRzd2blFMMTJBVC1DSWFEV1Q3enRsVWR3a2NHcURyekVUQmEzNEhiVnQxbFRRNTZ2Zk9SWEhr?oc=5",
+              "age_h": 1.2
             }
           ]
         },
         {
           "key": "china",
           "label": "Chine / Taïwan",
+          "score": 2.2,
+          "tone_24h": null,
+          "tone_7d": null,
+          "vol_ratio": null,
+          "lex": 2.2,
+          "ai": null,
+          "headlines": [
+            {
+              "t": "Opening up to the world: 25 years of China's WTO journey",
+              "src": "CGTN",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeDI3b1BpNU5KX1VGYk1ELUxXM2g3aXpqTm1DWFYxZWxTamxXZEpSZkJuSXlLTWpudnFpbFFyMW5femw0TGtqZEU1V0NLb3FCekNSdWRORUJVZ0QtNUZaREo4M0JLd0hvQmREMzl6S2swNG50SFBWNEl3OHhnT3NMdnJHMG1SV1p3SUJpcjJjMDR5SFBIczhNVzNROHJfem1sTXQwaWx2V3JEVXNSeDF5eTVR?oc=5",
+              "age_h": 1.0
+            },
+            {
+              "t": "Brazil's beef exports rebound in November as China trade picks up",
+              "src": "Irish Farmers Journal",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU3lDOHNlNkQtT0ZoNTNiLUVXeE9RTDQyTlQ1cG02Y2VDZ0c5Z3JZVXNPQUs4WGJiUkswOEtBMDQ2ejY0U0hIWGp2S2RuQW10dFhsMk1mQ3NCVDBQWktKRExpZDFUVzVidmpjWjZCbEtaZThmX1QtYTBScmttLW85aUNXWjA1NDFzejdQQkJ1cDJGX3FFVXBHeUpXemdud2F2dzdja3dKSXlUMjYwajAwdGJyeUlUaWo1Y0hz?oc=5",
+              "age_h": 1.4
+            },
+            {
+              "t": "Trump’s tariffs risk weakening US influence in Africa",
+              "src": "Moneyweb",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeDJvV08zMUNyQ1pxZ2JaTWZUUWNldjQxMWZsdVFKdnVhaU9DVjNaUm52cjVHMkx5U21FcEJQampZVGd2Z2d5TVpPYjY4cXBpMTczNGR3aTdsUWxVbngyUXNEel9TNUJVcmo2X1JtV2FqMDdrNjlnV2FNcHBYYXR4aXUwTVpJX0tXWlI0cldEY0dab3UwaXQzag?oc=5",
+              "age_h": 1.4
+            },
+            {
+              "t": "China resumes US sorghum purchases ahead of fourth Xi-Trump meeting",
+              "src": "联合早报",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdXQ1QUpCYTE3S05TM1c1bWJ2Y3FuOUVvcjBWX2FrWmh3TVVVcWlBZXRFeTQ3amJkSWJCeVBXdWR0OWJyaTRxRU1LYzBudDlaZlR0M0dQaUUwN0hDbjcteU81UkJCZzdSV3dCTUdJV2VtbFpZRzFkRXdwQmJGXzhsekhtTXlTMFowNGtoMTYyLVozVEl6UlVqRE96X3VPLXVnOXBYRVFYRm5yamM5V2RvbjRFaXExVmVkdjhYSXdSUnJaYTQ?oc=5",
+              "age_h": 2.1
+            },
+            {
+              "t": "LIVE: Trump and Xi Jinping to meet on December 14–15: Can the US and China avoid a new trade war?",
+              "src": "Latest news from Azerbaijan",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcUVtWU9xNjFNODI5Q2pEdzJQbDh4Uzh4N2FRTEx1R1oyUVlvZjBUSVI5ek9MQW1KdzQ0V3RlSl9qUDNwQ25yZEszeDN3TnMzMzBiTWt0OHI3M3ZpZlI1ZU96LWU0OHRjR1REYkVENnA4MkMtRnBVVzNUaFdvZmZRb296WlNEcEVDa19WYl90T0pHVUt1TW51M1hPWUQteHhUcEtUazdPVTNnMDlkbDlkZEtyYlp0UQ?oc=5",
+              "age_h": 2.3
+            },
+            {
+              "t": "Trump: US, China to extend truce",
+              "src": "Northwest Arkansas Democrat-Gazette",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwSmtyT0M2STlDMno1QUtoMF9WbXRvRjh6czRRYjlmUGhkUjFWeGxBZlVXNE5RbVU5MG1YaDZKenZUcmRjMlY3NVY4RkQ3Smo1RW1HeGRReklfR19jSlZUb0gxTGhKWEV2Zkc5ZzdOUDRaRndUY3lTVmN0MWF6TFE?oc=5",
+              "age_h": 2.4
+            }
+          ]
+        },
+        {
+          "key": "mideast",
+          "label": "Moyen-Orient / pétrole",
+          "score": 53.2,
+          "tone_24h": null,
+          "tone_7d": null,
+          "vol_ratio": null,
+          "lex": 53.2,
+          "ai": null,
+          "headlines": [
+            {
+              "t": "Global Oil Prices Plunge as Iran War Fears and AI Market Concerns Rattle Investors",
+              "src": "Kurdistan24",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWFA0c2c0aTVmbm1EaTgyRVdmekw2MVBSOGtqRlNBRHdramZKNkpyR2d5Ym55UlpVMnk1amZ6TWJXdFpydEpuNVBBUFJkdmhHcHRSa0Q2S2VJSUtrdFd5N2lvZXpTN1Z2Z2s3TFNRUU0xVjRwLXo0ZjR3Z2Fwa19oVjc1Wk9pNWVOMVo1QnFlQWlZWjVqWjNoU3Y1N2hMUVdaOHJYcndHY21rWHdBa1pJQzdwWEg1em9VUFZBYk9VVlRVT1U3?oc=5",
+              "age_h": 0.2
+            },
+            {
+              "t": "Oil prices slide 4% after Netanyahu departs as Israeli PM",
+              "src": "www.thenationalnews.com",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlczQjAwX0Z1MVBXREFUa0RQMllFd3VEZ3B6UHJRYTNNOE05R1p0SWhhTm8wWjF3TEJyYkFNWUNqMk1HV0pXRUtrUGpaM2JLeGtQeVJYTS16TUp1ZDV4anIwcklVcUp3d0t5Q3IteWhyUDhwZGRvNXFNbG1VdEJycFdQYXZOSjVlNE5TOF9SY2VYa0MtekRUT3AwQ0phOGJTRjRYRjVfRVdVS0Z4VG5SU19RclVIeTg?oc=5",
+              "age_h": 1.7
+            },
+            {
+              "t": "Trump’s Iran War Oil Shield is Cracking: Bousso",
+              "src": "EnergyNow",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd1FvMGlBcHhfNUgtOUsyUHNRcWtHMjVaNGwxc1JabERURTZLVng1UU55bFNTQ2MtUWcwWG9oYlJnYWp5Z1BmVDUxZDhuZ2dWWmx3QXVqdUFrbmtGdjlIcExtdHdEUjRqQTQxTWdxVjVWbXR1SjViWEpNclk4cTh6Ng?oc=5",
+              "age_h": 1.7
+            },
+            {
+              "t": "Crude Oil Prices Drop on US Move to Rein in Iran War, Israel Political Shift",
+              "src": "Business Post Nigeria",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXNJVzNCNTdzYS1FQzBYZV80bmc2NjNNWEVES1BDa1E3Z21jb1Bpd1pWMWFGS2xCWmVPTFZRNXI5RC1PTjUtT2ctb0JOSlI0S2VQN3JsMTZvWmhZWnNheE1QS2NLUlhIaklSWWdGUzh1TlN2X3pOb3FJU2pSbUUwRkQ0Tlc5WXJlckROOEt4SGFfRjgtRTRCNmRFQW1tOUdQSFd2a1UwclVld2lH?oc=5",
+              "age_h": 2.0
+            },
+            {
+              "t": "Citi Sees Oil Prices Trending Lower to $60 to $65 Per Barrel by First Quarter of 2027",
+              "src": "EnergyNow.com",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaGtvY0JRYTFTNGx6WWRPNlktZHl1TXNLUWpGdnhBZlJXMlFxalRjNWZqN2d0SFFzX25vWmRiVUlOeERfRUVkUXU1c0tzSkhUaW55SnJLTmowN0RoMm9qMmtleHM4eUhrQlpzU1N2QnpmY25Lb0NfRExSZ285bmY3bkVsMUExX3dMS1BxcHltYUFkSjY4bXRodHI0Y3d4aWlWel9SaUtmZFkwclM5djdDSHlJd0Y?oc=5",
+              "age_h": 2.7
+            },
+            {
+              "t": "Brent falls to $88 as US House votes to curb war with Iran",
+              "src": "Antigua News",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXVmNG1mSGM0RDNieTRTNnUyRy0zanBLMTVCOGtJVjhBMEhkSlJxQjNSd0kzQktqWHN5M0xlaHRFdEF0Z3d3YklRbldJekNHbW5UUkM0V2Q2MG9faFdGd2hUR2hJNG1CTHlmdmRoRlVmWmRJa002T29Ob05XRHYyZGtQLUZlZzh5UHlxUHNCM2VqUmp0dlNR?oc=5",
+              "age_h": 3.7
+            }
+          ]
+        },
+        {
+          "key": "fed",
+          "label": "Fed / macro US",
           "score": 0.0,
           "tone_24h": null,
           "tone_7d": null,
@@ -1860,287 +1948,190 @@
           "ai": null,
           "headlines": [
             {
-              "t": "Trump says US will extend trade truce with China",
-              "src": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-              "age_h": 0.8
+              "t": "CPI Report Live Updates: Inflation Edges Down",
+              "src": "The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLU5ubDR3ZUpVYWduQTlwMHJ0UHhMWXBxcUhVUVpKM1lLSkt6Ykxpa2hWN3dzMDVRMldVcVQzZHduMGhXdF9nWk5FSjRXN0txVmhBYTFoOGlDVlVRTDV2LW03T0V6SEUxUFp1ZkF3YkhzMWItRHVZWExMZUZGY190NHBiNVI?oc=5",
+              "age_h": 8.7
             },
             {
-              "t": "Before Meeting Xi at G20 Summit, Trump Announces Intent to Extend Trade Truce with China",
-              "src": "Daily Beirut",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbjkwaGJkTUZONmlvYXVuaDlhVVBGMll5Z1k0U04xTno3MGJSVkpPU3B4em9nNk1oc29QT3NZXzZxV1BhV3p5ZVFmcHd3MU05YVllR1IxcHJrTzZkX3ZDeUxBRHZpTnJvc0pMTEhsdUdzdE1QU241a2ZWd3pnTkJtYjE4M0RSZExNS3BGbTlBTUotXzVqdGJ0czBIelpXMmEzeE5FbnZMcE9MV0tQdXdv?oc=5",
-              "age_h": 0.8
+              "t": "The Fed (Barely) Hikes the Target Interest Rate After Months of Growing Price Inflation",
+              "src": "Lew Rockwell",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREZnbVJYcE5zNHlXVjNpczdtRXB1bmY1U3BhckszcjMwMjl0RG8yVnNXTm0yQl9pYndnc3Zfc0xISTJlRThIdGR1eW9RWm1GZk1jQlEzcUFOckxwSWM1b3BPYnFkU0ZvdjlVTDZQTHRIeDV5eFRCWnNIRHNFeXRIaFMwN25ZVk5FWnZLWHdacFBBNEwyTkRJWkc4REo5S2hiQVdtY0kydzExbUpLMF9NaFJRWEF2Qy1nNVFnRWJYc28?oc=5",
+              "age_h": 8.7
             },
             {
-              "t": "Trump says US and China will extend their trade truce before Xi meeting",
-              "src": "MLQ.ai",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOG9qN0pVMVFON2t5ZnBuQlpBbEdFbWM3YUlYMW5UalRQNl9BUl96ZnhTV21iaE1FWk84WmFfV0JNUV9KbERlZUVJWDc0eThQYVZYR0FFX1Z1T0lidy1PQnRFRzNJRi00V2E4QjNQaE9MTzU1RXF4YXgybzlnZFFJNEdoU3d1aDlMQXVXYlN5b1ZORTV6eUpZ?oc=5",
-              "age_h": 1.4
+              "t": "Fed Rate Forecasts Push Dow Futures Lower Ahead of CPI",
+              "src": "www.suaralandak.co.id",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6LXdwNGwtWGE4QkxnUVYxNTBFdkFYYzA3THEwRzFQVDhVYURuV2lTTFVZeWxCQkdwTE41QUJYbEo5a2hOa0tyRkE4Zmt5a25IVFlXeFhRU3RWVnVoQnc0WHdta0tDcnJ5ZnlER3VXNHFEQXJwTFE?oc=5",
+              "age_h": 10.1
             },
             {
-              "t": "Volvo CEO Hakan Samuelsson talks China, 13 new models; Honda’s next CEO vows speed and flexibility",
-              "src": "Automotive News",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU2stU1JyTk4tcHhWTTAwbHJ3R2Q5dFM4a3pCcE5SUmtieFV6bW5PSDZMcXYyOFcyRVJtWjV6M0ExVDlkS0trbzVKMl9sdWQyOWw1WmJLTXZ6VTFQcGxIVEtvT2gzQzIyejB5WGQ2VjdDLThfQWR0X0VlM2ZHcXp5SGJXT3lUaTBfWk5KTGdJeEViYmdySWUxT2lHa28?oc=5",
-              "age_h": 1.6
+              "t": "Current U.S. Inflation Rate Report: Inflation Is Up 3.7%",
+              "src": "Forbes",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IVUFzaXF1S0VPcVRsVHA5R1FDNXFGX3dud3Nta3BJTDJDazdoRjNhRkVhenRBZjZpREFrNkFaa08tSTNuQjRiZlhyVU43bXdXLXdwa2ZEMXZ5Y0NVaWh1N0wwbDV6MjRvdGN0ZFVDTlVqZw?oc=5",
+              "age_h": 17.1
             },
-            {
-              "t": "Trump Says US Will Extend Its Trade Truce With China",
-              "src": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
-              "age_h": 1.9
-            },
-            {
-              "t": "Trump Agrees to Extend US China Trade Truce",
-              "src": "cwibc.co.id",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SakhsWV9nOS1taV9GcHRzVFhHSzVxN0VfN0tGcEgxNGJyUEpzTFN1b2ppVnBFbkVVandxNU5UcUdnVDVnZVVHTndHSjZsM2VhanF2VzVnU2tzUWtxRVVvbjBzaVU?oc=5",
-              "age_h": 1.9
-            }
-          ]
-        },
-        {
-          "key": "mideast",
-          "label": "Moyen-Orient / pétrole",
-          "score": 7.8,
-          "tone_24h": null,
-          "tone_7d": null,
-          "vol_ratio": null,
-          "lex": 7.8,
-          "ai": null,
-          "headlines": [
-            {
-              "t": "Iran Just Declared the Situation 'Very Dangerous': Its Foreign Minister Says 'Our Plan Is on the Table' if Washington Is 'Serious'",
-              "src": "National Security Journal",
-              "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNT3d4eDZveWVTdzhrLTVBZGZDWXVSRjY0a3NTZDU1X05LeVlaMVk0Snhwa190UE1oem4xRTFwbmNxZU9uWW5tb0hFQTVibURfVWVkaFFsTkwwZy1mN0VXbC04RzZaeGdPSTl3c3dTSmJ4ay1IVUxxTERVa3BzQXhLV2Q1SjZBUXlLRnByMkdKMVBzc1ZuRnctSjRnQU0wRUYzcXJWbEZhSFdYeUdjNzdrMXhvbWVHUkdRekVFTW4yZF9VNTFWR1ZrRVhJT1BIbzFtNXlPVTI5UTFyRFNMbC1Ka2xuQzkyVkJMdmxtOUw4Wmk5UQ?oc=5",
-              "age_h": 0.5
-            },
-            {
-              "t": "World Absorbs Historic Iran War Oil Supply Loss, But Depleted Stocks Bring Risks",
-              "src": "EnergyNow.com",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbW5RLWt6Unk4SkNYOXIySEZqOF8tTUs3NWNZWTRWaUEzVW5MVmNqSTJqTnY5UTZZc09EY0RlLTc3UWcyTWlFcnlLdFdQSG9WSm1RcUFwNENpcGIxQkxmZU53VkFRM3o3aWtQZDRsQ0NHR0ZsejFVdHhyR09Jb1gweU1BLVFCSE1yVnBYQmV3VDRxcEJHVGMzNXh4QTlQbmQzaUJRaVBxM2FRQ3dCX0Rz?oc=5",
-              "age_h": 2.2
-            },
-            {
-              "t": "Traders Place $760 Million Bet on Falling Oil Ahead of Hormuz Announcement",
-              "src": "EnergyNow.com",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaDdVU2NxNHdNSC11d3lLaEhabERiamczVGhtNy1TaXNPb0ZHa1A4Mk5aeThSZTRRSTExOW9lRER6RDRfTG9XOG43NVF1dnNQcHZCQmhDXzA1R05xQlJrSGF6X3lBWm1iZ3cyNUtxdEVlVmlwRWUycEpjREFnTmFxNXpWUWR1R3hKdW43Q21nc0JGUXE3TGhIbkdWUlVqeDNsV0RSTkZuSQ?oc=5",
-              "age_h": 2.2
-            },
-            {
-              "t": "Goldman Sachs Says Gulf Oil Flow Recovery Uncertain Amid Renewed Attacks",
-              "src": "EnergyNow.com",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDROOURKZkVDMXRWd182Snc0cldual9zWklWcmFyRjZlWWw0Z1NMNGE5SVVmeG55TTNOV3BfOUd4WTdORjBZNEpidGMtc0ctcnFCamhHN1hNQVdNajdUaG9NUWVhaVVXWnpRazlNMjkxR1BONWRvX1lrV3huVDVRRDZMRFZwT2VDUEdYckh6cnlLU2xIOXV5ZncxdXRkV0poOF9JSkZR?oc=5",
-              "age_h": 2.2
-            },
-            {
-              "t": "Tanker Operators Halt Hormuz Transfers as Iran Attacks Persist",
-              "src": "Limapagi",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Ec3Y5R3BaMnhieXMxTlp2ZlY1aGtiU1F4MUhscktVUGtQdk5MaWJldG9wWDNXQUM4YnpYNU5fV1dyZTZfUE05Y0oxUHJtRmlWbWs4d1hVMVdxT3psNFZWak9uM1BMa3FRMnc?oc=5",
-              "age_h": 2.2
-            },
-            {
-              "t": "Iran Attacks Push Tankers Away From Strait of Hormuz",
-              "src": "cwibc.co.id",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WQUVGSXBGa3Y3MDlVQ05JUml6bl80NVY0RVg3MHp1M2ZIenl6bWdVcmh5UkdDSFRNeGNib0dQZU95NTJyUzY2M2s0dGlMeFhpZDlNN0tOUTdSRDQyTlltVVdkTGM1X0F6NVAwdQ?oc=5",
-              "age_h": 2.3
-            }
-          ]
-        },
-        {
-          "key": "fed",
-          "label": "Fed / macro US",
-          "score": 3.0,
-          "tone_24h": null,
-          "tone_7d": null,
-          "vol_ratio": null,
-          "lex": 3.0,
-          "ai": null,
-          "headlines": [
             {
               "t": "CNBC Host Confronts Trump Econ Chief on Whether President’s Meddling With Federal Reserve Makes Him ‘Nervous’",
               "src": "Mediaite",
               "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcDg0dTdSTlRqb3FrTzJGLURub0x0Snp4aktpYV9BMEVid2dQR0Z2WFJBVTdtR2dRY1prVUtNV0xHaE11Sjd4VURqXzV6Y254cUx2UlQ0U0t2QXhGSm80VHJiTjlYY2pHUDBZYUhvMFZkc3JiTEpCaHhBZnJMREdQVDRWZHJtUGR0UjdmUnlGVDRZMW9DUGo5OFdFeHl5R0ZDb0FIUkQ2MXZ1Sm1BenMxRUdBbVFxanpaZjZUNnlmTDUwRkZKQXlvMEVFam5PMzg0MXBSSlJkWjg?oc=5",
-              "age_h": 2.8
+              "age_h": 17.4
             },
             {
               "t": "Inflation remained high last month even as gas prices fell, presenting a challenge for Fed",
               "src": "WVUA 23",
               "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVWFIdC10c1ZPMEwwTUdYeHRIaXRDQ2RPdS0yWlRRY1VxXzlWeG10M0U1VzR5N3pQcjhhb2pSUEZsMHUwQ0xmY29nT3ZlVmFid0lRUXZ4QkQ0Wmoxbk51Z2JRellsa2ZLcGh0dUZDRjktakZqQnk0M29ELUdGSWRhT0lZaWdGYV9hR1dza1Z6eXdlRjlWclFHMDI3M1lKVmRNeDNiR1BmTUZpNU5MNDRaU2N1N0YxS1NwQVZWNllQQTVtbDJMa0NqYU5pLUp3YUlfcDY3WDlCanVyeXpOUGQwYzF2YXlSUURLSUJTNVpJY25DZEh2ZzdLSldFUQ?oc=5",
-              "age_h": 3.6
-            },
-            {
-              "t": "Federal Reserve raises interest rates by quarter point to combat inflation",
-              "src": "WSYR",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeTNrRGFFaGlKRGloVHRCVW9UR0RkS280MDJQWm1jRm51N3hCTjFKUWdnVzZwaVkxRWV5b0o3REdLRDhtTGs1QzNoUHBNaVprdG94THhxV0ZXSUc0R3Y2QXdnV013dUFVMEFTVFdzTENob2FreWpQU2Jwek5mWjZ2QWdmNzljemVHNl9pUnJySHZ0SEMzX2xmbkxWTlJVVGwycE5GRDU1VTNNdVBZcldMODlENXM2el9NWEHSAboBQVVfeXFMTXkza0RhRWhpSkRpaFR0QlVvVEdEZEtvNDAyUFptY0ZudTd4Qk4xSlFnZ1c2cGlZMUVleW9KN0RHS0Q4bUxrNUMzaFBwTWlaa3RveEx4cVdGV0lHNEd2NkF3Z1dNd3VBVTBBU1RXc0xDaG9ha3lqUFNicHpOZlo2dkFnZjc5Y3plRzZfaVJyckh2dEhDM19sZm5MVk5SVVRsMnBORkQ1NVUzTXVQWXJXTDg5RDVzNnpfTVhB?oc=5",
-              "age_h": 12.6
-            },
-            {
-              "t": "KOSPI Rises 2%-Plus Despite U.S. Rate Hike; Brokerages: 'Cycle to End After One Hike Next Year'",
-              "src": "뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DcmJFNURSQlE0NFRJVTQ5MmJSU1VxVHhpUC1wZC1KMURQYXNNR1EwNXlMVFpnMG56UXJyVXV0bWpWc3h0akk3UFNrR1R4LVFHMmhDWg?oc=5",
-              "age_h": 13.1
-            },
-            {
-              "t": "Australian Dollar Outlook: RBA, Fed and US CPI Raise the Stakes for AUD/USD",
-              "src": "FOREX.com",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWlpjNE5WWV90QzNHTHI2dlMyejhoUmV0d1JQd1Rld1VoLWxuY1N6ZGpMa2VMbkZWQXNMajJnNXIyZ0lLTVBseWtMbER3eWRyM0NJX1RiQWdBc2JVMlJIWVpBSm5zR3ZfVUp1S0Z3X3FhdldvYi1XdXIyQVJMaEF1Z1prZk8xeE1yczVydTV0VjZVNmZEREREZXBvQklDNmZVV1BkbS00SDJMdFBSTVB3bW1sQW5yZ05Yamxqcg?oc=5",
-              "age_h": 15.4
-            },
-            {
-              "t": "\"Inflation is too high\": how Kevin Warsh led the Fed to two rate hikes in 2026",
-              "src": "qz.com",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5obEJvUkptclpfcm54VnVtVXNjWU5sWWtURzZzSnhVM1RraWRPVFprM3FucXR4eGthVHpwajFqN0hyNElycjk5b0dRNG42a1BYMjNSaXVkLUk?oc=5",
-              "age_h": 22.3
+              "age_h": 18.2
             }
           ]
         },
         {
           "key": "crypto",
           "label": "Crypto / régulation",
-          "score": 62.2,
+          "score": 26.2,
           "tone_24h": null,
           "tone_7d": null,
           "vol_ratio": null,
-          "lex": 62.2,
+          "lex": 26.2,
           "ai": null,
           "headlines": [
             {
-              "t": "Ripple’s RLUSD stablecoin surpasses $3 billion in market value, ranking among the 21 largest crypto assets.",
-              "src": "Pluang",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSTZEaXlSVjZfQ29HRkl0cWRuZFlKXzZ4RE15YzZnbzJSdGJRQkV2NGV3VHJWVEhPN0JfNGtGV3Eybzlucmo3d2NhTXQzQ0k1cXBSemxBZUNNTlJGRU03Qy1FcTNHWWhGemc1ZFMxX05Eajg0UHk1T0I3QnFGLW9jWTBONUJEUGduU0Nlaw?oc=5",
-              "age_h": 1.2
-            },
-            {
-              "t": "FDIC approves final rule allowing banks to issue stablecoins under GENIUS Act",
-              "src": "Crypto Briefing",
-              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtRDU1WG1qTGxyNnphNE1TZmN3QUJVZkN5U3o2YkJVbHM2MkpfanRLOUVtVUxOWHFvTGRSc3RlMmJUSkVfWW5pYzlxNi1CV2ZDMFZtdTRabEJUd0p1dm4xdXdlcEFYNnRUdTA2MU95TV81bzE0Q0NvTEN3?oc=5",
-              "age_h": 1.2
-            },
-            {
-              "t": "XRP (XRP-USD) Holds $0.80 After 23% Crash Rebound; Reclaim of $0.85 Opens $0.93 Upside Target",
-              "src": "TradingNEWS",
-              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSGwxR3pUTkpzTnE3NlNtSjNOYXBnUW0ySGpId0tld2hBazI5Ykd6aDJPNWV1anVwblU4OFI0SHQ2aWxzWU13djFCRXJWM0g1YVp2c1NMVHZJeGhKbWhYU183eFl1QUJrdmFQS01oWl9Dckw2RVVJZ0VxTXFUenJYdXdNM1E4UDVPbzVWT3pKNEVjTGRaQXFpVG82T2NXUEZfdlpqZ3FFbXlycHhzVTM0UDhlNWlubDhDaXhxRXNBdEtJY1RZUmp2dWVJcw?oc=5",
-              "age_h": 1.5
-            },
-            {
-              "t": "Ripple’s RLUSD Stablecoin Surpasses $3 Billion Milestone",
-              "src": "Crypto Economy",
-              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQenpsRS1NYUdwOE9mR3R0US1mWXZuWmdVcWx2a3lrS053aU5PMU9ESXpFTElNbDd0RVVmLWllTVFNZFh5aW0zbXczaFhscnBHbnRQX05yak9FSjJlYzZfRHlna0RucHFVNDctbVpkUFBYWDQ1UXIweXllMVEtQ0tTeUxXNmg5dHlhWkE?oc=5",
-              "age_h": 1.5
-            },
-            {
-              "t": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
+              "t": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
               "src": "The Block",
-              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUjZXUEh6TUFpZnFFT0Q5dnRkX0xhYWR0Zlo0TllUUFFQM2NhYUdlX3o1Mks3STY1UklZcW1yVFlyVW5lT1k5Z3RPUUVoTllOanJwMk5RRGd5ckFZVUM5anJuYk90UEt3dnVWUmI1dGMyUTQwUnB1NkRFMDNNWTBxTm9MWlZ4VTdHUlE0NHd4NGtSdDY5dkhPZGY0Y1U5UUtxN1oyc0swMkFfNVZJZjFnUm94UHB6NTFaNzdScUNIYzhFSXJzcXlKZFZES25sTFE5YUpyc2JrZGRPdmR0VmlnaA?oc=5",
-              "age_h": 2.1
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLUNNanRTSnZfdjVKcnlSWGtnZGNwbVZweFI4eWl2YzYzT1l2WlpFZjVuSlJEeS1VTmdMZUpGUW8wR2xORndGcWtKY2dsVW9kbUV1eDk2c05OMFM0dDFBY0tHUWdPalpJR01HUXRkQkpacFNtV3cwYU45VURPcTVvNUxGajdHVnZpQ18wbWhUcThrMGYwa3pKcEZCT1FycmRI?oc=5",
+              "age_h": 1.0
             },
             {
-              "t": "French Bank Societe Generale Inks Bitcoin Custody Deal With 21shares",
+              "t": "Why Did the Highly Anticipated XRP Ledger Upgrade Fail to Go Live?",
+              "src": "Kriptofoni",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93cXF3WVZYTTNmcFNVM2p0ZHl2blZNMTUwVGZwaUNGUlN2TFdaRnN6dGxPM295RkM1VUxSb0REVVNLaVdFMXJ1cnJ1ZC1uMXZlV09MN3ZpcnNrSHdLWWRaSktSV1Z2RHZTeXItSnJJaWtQWlVYajFqdHVqX0tWclU?oc=5",
+              "age_h": 1.0
+            },
+            {
+              "t": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
+              "src": "The Block",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSTZBSGZaZm1EWXZSOGhsd2MwRktFSXk2OUNDVlhfQlNHYkR4bDVwMXJjTHFWd3FNbEFtYVVITlF1bVNBQUJwbXcwbkJaaXRua1pEUEpudnFhdTBLTndyRVU3NzFyb3VrS1d4Vy1VT054YVB4bEtFQkhoblY2SEFmOUxuTG1iYVJCTEtVcnJqZGE?oc=5",
+              "age_h": 1.2
+            },
+            {
+              "t": "XRP Price Slips to $0.78 as Uphold Opens RLUSD Loans for Holders",
               "src": "Bitcoin News",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWG5lMjJfa2tUNTE3WGtJVFVVSlFaZzBmT0RXbDNJYXk0a00yMl9GM19lSW10MHRpNVVnT3BLOTB3WG5UcGFCa3BLNk5zcm5CY0F3WDAycVo3LVFUSzloaGtwMVpkRjA4V0t6dFBXTi1zNTFqVi1QRHQtaWRXT0p3TENtd3J3OVZJZDFfVFNkTUowUDNJcXZRdzQ4MEk4bHBzYi1HOWxyNE8xdw?oc=5",
-              "age_h": 2.3
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZFc5MU03V1VHa3NCRW9vYUZYTkVvWWVKVzhuMkFkN0NKMDhJbDRqcjJUbkY4YXdBWGxCSzNpeXNkbXNZTlJlcVVIeDdsX0I2ZmlhQlgxV2t2bFhyQ2JSUTJWaHhTdEFGMmZPR0hxN2RpTVp4T2R2VjdibThpTDlJSQ?oc=5",
+              "age_h": 1.3
+            },
+            {
+              "t": "BlackRock Says the BTC Thesis Is Intact, Blames Hedge Funds for ETF Outflows",
+              "src": "CryptoDaily",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUxFejkyeE5LYzB4S1JEM1F4SjBlLV9tblBEZzRITFdnNmQwTjk5alVxdlZPU3RESzlJUEZUendYLXRUNXNvekZkcEhnMWM5THZZbm1hMHhnWnZwdFYxMGZtbTZYc0ZkU2JFa0dzSkhvd2JjcEF1cFd1UnVRNkg2QWh6eHRRZTdHN0U5WjhhdUU1RjcyVTBzTjRoWXplb3pjMnpzYloteHBrMUNVVkE?oc=5",
+              "age_h": 2.2
+            },
+            {
+              "t": "Crypto Today: Bitcoin, Ethereum, and Ripple at risk of further weakness",
+              "src": "Mitrade",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMnBGTXRQN2NHeFhxNzA4ZGNxLUpOdVZZdmZYVUJ5ejNCdDU0a1RFcmxKRHRUdlBoMU44S3JnbWlqS2VnUEJabnZ3TjlReGxjR0xsQmhqZ3NwZXJXM2FDdHFZYlh6cXRrdXF2b3pSVG1xLTNNaFVYc2F5bmlxQkpTNmhXWQ?oc=5",
+              "age_h": 2.7
             }
           ]
         },
         {
           "key": "ai",
           "label": "IA / tech",
-          "score": 3.6,
+          "score": 0.0,
           "tone_24h": null,
           "tone_7d": null,
           "vol_ratio": null,
-          "lex": 3.6,
+          "lex": 0.0,
           "ai": null,
           "headlines": [
             {
-              "t": "Nvidia shares drop after all gains from Jensen Huang’s return wiped out",
-              "src": "Ticker News",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVGxTQkpxSnNaZEJlTTBwaXFSVUl2YVpIUXFpdG9JNmFHOEFOX0lSWDZQTFE4R1JmRjRRUXNKTnpQdkVhSVFQQ1JxSHdpNWtIOV9kWi1iYUZtaUxYUGFUd2dPSzBQbUVLblhSamRvb1lfdGRQM3lybTFfTG5GRVp0N1hVdzlrSllXV2lJ?oc=5",
-              "age_h": 0.1
+              "t": "Nvidia to change how it supplies AI systems to prevent chips from being diverted to China",
+              "src": "NEWS.am TECH",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzQVdiZm05eDhaQjU4ejEzdDI1UGRqc3libjJmWWNBOUZtQS1QQlB5R0htckJsOGxqRlZWVldVUUlZMzhUSUpjcQ?oc=5",
+              "age_h": 0.2
             },
             {
-              "t": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
-              "src": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
+              "t": "Nvidia’s 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week",
+              "src": "TradingView",
+              "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOREt1ekVNNk1uNkNTU0ttalBQYlNJOVZDZDhQZ0Y2ZXVrbkI4dEk5R2FnX2R5RTdNcWJaNURzdWxCZUJ0YVFOSmxsX0YzdGg5TWppOVY2dlpfREhBMWVpdkloVG1ZbW02R1VmVi10MHBwcmJPZjZXd2M5MjFVaFl5MjVmbEMzV0NHNGNSU2Via0ZJV1Y5SVQ2WjN0SHdEVjc4U0xEVE9lcDBpWEFPbkEyckNVMWw3YmFIUE54bzVlb1NZbnl2WWNKVkN4R2Z0SXAxU2RaX09reXdRQ0V6RDhfU243NktvUHg1OVcwaE5hVkM4YklZd2FF?oc=5",
               "age_h": 0.8
             },
             {
-              "t": "- Nvidia Faces SEC, DOJ and Commerce Department Investigations Over AI Chip Sales",
-              "src": "Coinpaper",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXdlRWJBYVdsYVhTQlZDdkJFRHVoQ0JqOFoybFVCbVlNOWZEanpwQXFSSngyUFJvSE5fVVZ1eHk2blQ3bkNmekFEQVRBaERVbzlhQkoyQnp4RzkybmhLclhtMjdEaFREREpYd3gtMVNZTnN0RHJ0a2JWQlMxODVzcGNEM2NZRHFQR05NZXVkYV80UEx0NlI2bjd6bUVhVktSNUh1clVnZ2dUZw?oc=5",
-              "age_h": 2.6
+              "t": "Amodei says Huang and Zuckerberg underestimate AI dangers: He called for an AI safety culture similar to th...",
+              "src": "Bhaskar English",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTm9VQzYzNTJBVjZieHV3YlJ6Yk1kZlNLNUdyWVB3UWkzN1ZFanlvcm5PS1NURjhPVVNBaVRONFd4SzZsR1JMRFpqdkdGMXlrLUxqNDlKX0hGU3F2bklTWVdyN2t6eFZUVEFXbjd6STlHTE1Sa2JHRUJqNGNMZTVDYjJudlYzXzN2MFdpT3FvMzJTcjU1eGlpZ2UtRGRiNXBmV2VUZkxWYjh0dEhfbXV6ME9ZcU9NNG5fcDBBOEpBVjA4UkVHR0xybWFlTdIB0AFBVV95cUxOTE04WjhxY0hKYXJMT0FfQlMxVkJpcjNCbUtTeVpqYmFjWFJBZ3BzYU1RaWs1SkcxSG81cm1JcDFMOFFZX1JvaldSbzVqWEtybGZxTTlZQ3pGYWtxZ0NQaVhsckY4OV9YeDN2eG54R21GWGg2Qkt2eVRuVlBURDZSb3Vnc0tzRWxrMzdmYzZXNEQwX2wtazQwc3htMWZHZDJqRkEzYkxGZkVlWEJYTWl2d3FaTk1venlWRU80LVo2azc4NW4yNGYtNXZlOTk1bUo2?oc=5",
+              "age_h": 1.1
             },
             {
-              "t": "Gigabyte chairman says it will vet customers before building AI servers",
-              "src": "MLQ.ai",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSEgwWG04Ql9xak1KbzkxNENISkhJX2lWNko1S1NNM2NHWTE0aWFKcVgtUUNzS05RcHcxUHBDZnRnT28wWTFnNEppWmdZN1NOYzJhVEFVTkw5MlQySzRVbFlUWDFmX1RsaHZaVTNDMUZZYWcwYWxLZEp1U1J2TTJ5QW82UVVRdDFLZFZvQTJ1NTgyMnJXdmhR?oc=5",
-              "age_h": 3.3
+              "t": "Gene Munster Warns Against Restricting Open Weight AI Models as Congress Moves to Tighten Rules: ‘AI Is W",
+              "src": "Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNelFhX3ctUW9kODVOQjZsX2NsUTNSQXlNYWNuS2FhOWJBY3BZVVV2TnNIV2N2MHdHUTljWTNQQlp5OENJUWVDbDhlVWRXbFMwOUUwZ1hWYVFfeks0YzR6Q01tU2ZWTlhoNUVLeWNVRUlxOEc0ek9iTjNjX0xYd0l0Zk1fYTk5N2NIMUhDczc5eEI0UjJYZkk5RnVCOHA1d1JFVm1YYU1yRXFOYUNoako2N2s3ajNWV25YSHBvUVpPTEVOYXJXbGRZQ2hySHZuRm5tVF96NnYzVVBka2lELVNraXcteWpwNjJTY3UzWGduWVJjVXh4TVlYZ0lTZDVnYzhYa0p1dUV6VVFWazVueU41bl9lUlJoNENvUlN5bzljc2o4T2dyR0E?oc=5",
+              "age_h": 2.9
             },
             {
-              "t": "Nvidia’s Accounting Contains Flashing-Red Warnings",
-              "src": "The American Prospect",
-              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUkxWMjdkbGd0Rlp4aUs0bTRURThqaXZ0T3FIdmJiZHVZUkEtM3o1NnUyTmF5ZnZvUXNjMzJaWFA4U3NyOFQ3MjI2S1F2LTJ4MnRvdVpFZUg1WlRxdUJVQndoblpXWnM0MHhiNGVGT3o0NVpabVllV1hIR1JqbnRnWW1OMG9GQVE2YUE?oc=5",
-              "age_h": 3.3
+              "t": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
+              "src": "Just Security",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhkb1RhY0dCWUV0c2VzWTlfcXE1NEtnRXMtSDRLcmsyLUtoTjZDN3Rla0c5NHNrU3BvRUU4ZmhPeVFjamxCbnlZdmlfWnhYRjNaZ1BuRDJiME8wWFZYXzlKUHM1cElpNW1Bdy1WSkdaNGx1Zk1xcnlBSzZJbDhqeXlNaw?oc=5",
+              "age_h": 4.2
             },
             {
-              "t": "Microsoft Stock Jumps After the US Open: A 5-Point Proposal from Brad Smith Says Why",
-              "src": "BeInCrypto",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43NDB0VjFJdDRUVEdKcEFaMTlNY2M3MEphR2xQVlBzNXRNTDNldkVBNWpOTnhFS1RMRkFuelBWZVNkWTc3X2tFVmZOaW9LRTNRNFVuR0xYbG1XSm95X1RVMHpIX1JvWjAyaVdJd2F3?oc=5",
-              "age_h": 3.4
+              "t": "Nextgen’s GHAF Gives UAE Institutions an Audit Trail for AI Answers",
+              "src": "PCMag Middle East",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaGthdU9rbE9SOTZYMFpxbFUwSExXQ3lDSi1Cc2JlbDk4MU8xNTlEaHJTMmVJWkZra3VrZVBQRk8wSE9pRTczOFR2NEk1RjJVSFFMOTE0QXRsMHFfUWxkeXlwendDNUZ4MFBVeTZJd3J6czlEV2JJblVmdEd6WTh2NE5KQkRTalpzLUF3ZnNoZkVvZEgxOWYyelJIMWRUZ2lh?oc=5",
+              "age_h": 4.7
             }
           ]
         },
         {
           "key": "markets",
           "label": "Marchés / récession",
-          "score": 24.8,
+          "score": 8.9,
           "tone_24h": null,
           "tone_7d": null,
           "vol_ratio": null,
-          "lex": 24.8,
+          "lex": 8.9,
           "ai": null,
           "headlines": [
             {
-              "t": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
+              "t": "Bank of India Approves ₹5,000 Crore Capital Raising via Tier-I and Tier-II Bonds",
+              "src": "Sahi",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYl8ySU4yRERMM1NDNnp3NWdkckNGQ3ZQVnVSV1NVbGlPQ2syU3Ytem5JYmxZLWpCbnB4V1NubWlQa3ZyNU5iR0dtUnlDYVlnUnlXT1Exb1FwRmRDSi1CU0R5RjZ3SU1CQ18xWWRfLW40YnllQjhCTGdrQ2l5NlpRd0lhdGpkdXFpTkRiUW4wUWZQc01TdTEtdjhQM0NjWWI5blNnSERLY1A?oc=5",
+              "age_h": 0.7
+            },
+            {
+              "t": "Best High-Yield Savings Accounts of December 2026: Up to 5%",
+              "src": "NerdWallet",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NdV9qYWliMjhwUER0ZE5VekVvZThtcDdxZ2RVRkFaajktOGUzT1FsX3hvRVBOU3ZXWTBkVlkyWXBsZ1pLcUNhemtyTm80U0ZDYXdtcnphVWFYYVYtZXpxMVlHcDlxTUE3bkMyRXJEUy1oLXMxazJ6SHdmSXdDRWs?oc=5",
+              "age_h": 1.5
+            },
+            {
+              "t": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap",
+              "src": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5",
+              "age_h": 1.6
+            },
+            {
+              "t": "First Citizens BancShares, Inc. (FCNCA) Stock Price, News, Quote & History",
+              "src": "Yahoo! Finance Canada",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tem9CQWNZejItY2FjdE96ZlMwYUhKMlE1Tk1QTlVSS3pZMlN3cTczVUtEU3l3QVJMdENWYnplRUFnMWh3U1E0bEFxbldyZFJucmVz?oc=5",
+              "age_h": 2.1
+            },
+            {
+              "t": "Australia’s private credit investors look towards Middle East",
+              "src": "InvestorDaily",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM1JBVXhxcC1ILUZSUjUta1lzNnJaUWRRV2lvbWtsVjlYbElkdG9QWlB0Qm9sVTdZdWptMHpEcllBSE12WGNxSzRzcWdzeFJ2V1VEMXRjdXFyZE5ET0x1a19saV9NTjB1UG05UnI5QVJMNzhFOXotZEZIQ1NjTVBwQzc3eHVPZ1ZLT2dHRkNXS21SNVBLVktCR2FR?oc=5",
+              "age_h": 3.4
+            },
+            {
+              "t": "AI debt binge is starting to rattle credit markets",
               "src": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEtaTnB4VFpDR3d1OTZ5emREVWpBc1FPMFlISGRURkwzU0U3RElKZ1F1NU1VNW5sN2stNmRFQUNILVJ1NC1xbGFpTkI0YVE0NTlEV0E5a3hIRXZfaWIzaUFhMlRDLTltaUd6ZWRsN2FXS0hQTk9ab3gxRVpCcnMyMUhlNHdiV1R0TFpHaS11N25ZcXp2eFRaTWVKUmI2WnYzZnZUbFRSS3BRcHFLTTFXeHdxc3pjMm1FQm1J?oc=5",
-              "age_h": 0.8
-            },
-            {
-              "t": "BMO: SEC Form FWP filed by Bank Of Montreal",
-              "src": "Quantisnow",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWWRSc1doQzhYWUpGRTVCQUUtR1RGVjg4QzR2clpubzJ5SmJxYmZIcEhteGtPNzcxNkdDOXRCdmNwWnJRLUsxM0VwamdzbmtVOHNxUWlCbFJzZ0tBNF9CMnc3MHFaRm4zTGcxSXB4Szd0bzAyUHRwcGlTSTgtdW9Fd1dCWXIyaXhk?oc=5",
-              "age_h": 1.2
-            },
-            {
-              "t": "3 Asian Bank Stocks Retail Investors Are Watching After The Fed Rate Signal",
-              "src": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa3hHd1czX2I3bHFXMGZxQUNYWDBJODdwYmEzSDNGbkVlaHpENFI0MzUtM3pDTENWS094cEFLS254WnM0ZGRUVk5Db2stUWdYNVF3SWdoUmNaRlNaUlE2UmJ5ejRIUFJKcUJyM2VGNGljUDZhRURVYi1vSEgxRTc0U2FuamNVSGRxeE9FbWFRa0k2Rm9oN1E?oc=5",
-              "age_h": 1.4
-            },
-            {
-              "t": "Here is how the latest rate hike will impact your money",
-              "src": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5",
-              "age_h": 2.5
-            },
-            {
-              "t": "Rates, Credit and Earnings Put Bank of Montreal in Focus (TSX:BMO)",
-              "src": "kalkine.ca",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdzlSamJYUjJ1NHhYdE9SbjBLeEotWlBKcVlTSHpHYjRsY2UyTGt5QzBMY3U0Nmg3YWowOEtiOEszQTRPdWw3NzlxTTk0eWdCZWJ2LW44N1R2SW9TRjdQZE4tcTZMUzdlaHVfOWdUYm9zejRmMXo3TjhvRHRpVW5PVVJFVjc3THg0N016WWhHcWxocXgydFZkUkhZeUU?oc=5",
-              "age_h": 2.8
-            },
-            {
-              "t": "Rates, Credit and Earnings Put Canadian Imperial Bank of Commerce in Focus (TSX:CM)",
-              "src": "kalkine.ca",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVjIyTGk1eVdiWXREam1memhLMFFZaEtUa004dWZwZVNOTkdOX0cwRzZhV3NYcEpUT1lnY3Y1Smk4MEJBalJtU2hPbjNMb2lhRi1ZQnVHRUhZNW5nMndxZU5TZmh0YU9kaUY2aDF4UTZxMS1QanFjUV8xdU5INkZPbm5pY09JbF96eFNIQ0J0dTE3OG9KQmRlRWFMZ2l0ajhkaXA4ZGVxRUp1ZFNVeXBrdGZCZw?oc=5",
-              "age_h": 2.8
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnRwUExsamI2Y0Z4eXUtYUFwdzh3OEVrblhaellyUXZZWjlyQ295UThKSm5QdW1EQXlxM0lGOGRTMXBrNnhFRUxCUFFBY3lnSEdObGVBQUU4cmc3VzRLMmNLdnhJMllDdVk1cE9taFg1OERHMUZROUFzUFFZcG40azNDd3hFbzJHSFZxaXdxWHQyR2pORWVpNS1CRG9faUk1MWhMdWJn?oc=5",
+              "age_h": 3.8
             }
           ]
         }
       ],
       "lex_history": {
         "trump": [
-          1.625,
           2.625,
           0.875,
           1.0,
@@ -2307,10 +2298,10 @@
           1.0,
           1.5,
           0.75,
-          0.25
+          0.25,
+          1.875
         ],
         "russia": [
-          1.875,
           1.5,
           2.0,
           2.0,
@@ -2477,10 +2468,10 @@
           2.25,
           1.125,
           1.625,
-          1.5
+          1.5,
+          2.125
         ],
         "china": [
-          1.125,
           1.0,
           0.875,
           0.875,
@@ -2647,10 +2638,10 @@
           0.75,
           1.5,
           1.125,
-          0.0
+          0.0,
+          0.75
         ],
         "mideast": [
-          0.875,
           2.5,
           1.5,
           0.5,
@@ -2817,10 +2808,10 @@
           0.125,
           0.5,
           0.375,
-          1.375
+          1.375,
+          2.25
         ],
         "fed": [
-          1.0,
           1.143,
           1.75,
           1.75,
@@ -2987,10 +2978,10 @@
           1.0,
           1.125,
           0.75,
-          0.833
+          0.833,
+          0.25
         ],
         "crypto": [
-          0.25,
           0.0,
           0.0,
           0.0,
@@ -3157,10 +3148,10 @@
           0.0,
           0.0,
           0.125,
-          0.75
+          0.75,
+          0.5
         ],
         "ai": [
-          0.875,
           0.25,
           1.625,
           0.0,
@@ -3327,10 +3318,10 @@
           0.5,
           0.25,
           1.875,
-          0.625
+          0.625,
+          0.5
         ],
         "markets": [
-          1.0,
           1.125,
           2.0,
           1.25,
@@ -3497,20 +3488,21 @@
           2.375,
           2.25,
           2.0,
-          1.875
+          1.875,
+          1.5
         ]
       }
     }
   },
   "prices": {
-    "xrp": 0.79637,
-    "btc": 47371.2
+    "xrp": 0.78229,
+    "btc": 46910.0
   },
   "buy_zone": {
     "high": 1.12,
     "low": 0.9,
-    "dist_to_high_pct": 40.6,
-    "dist_to_low_pct": 13.0,
+    "dist_to_high_pct": 43.2,
+    "dist_to_low_pct": 15.0,
     "in_zone": false
   },
   "sources": {
@@ -4847,8 +4839,23 @@
         "events": 50.0,
         "news": 17.8
       }
+    },
+    {
+      "d": "2026-12-11",
+      "s": 38.8,
+      "p": 0.78229,
+      "c": {
+        "trend": 80.0,
+        "momentum": 12.1,
+        "leverage": 45.8,
+        "volatility": 48.9,
+        "liquidity": 0.0,
+        "sentiment": 95.0,
+        "events": 0.0,
+        "news": 19.2
+      }
     }
   ],
-  "delta_prev_run": 4.0,
-  "delta_24h": -3.1
+  "delta_prev_run": -11.8,
+  "delta_24h": -11.8
 }
