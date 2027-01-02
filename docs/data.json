@@ -1,15 +1,6 @@
 {
   "series": [
     {
-      "d": "2026-07-06",
-      "c": 1.1438,
-      "o": 1.1562,
-      "h": 1.1634,
-      "l": 1.1085,
-      "s50": 1.1911,
-      "s200": null
-    },
-    {
       "d": "2026-07-07",
       "c": 1.1112,
       "o": 1.1444,
@@ -1348,7 +1339,7 @@
       "h": 0.9559,
       "l": 0.9235,
       "s50": 1.1271,
-      "s200": 1.2138
+      "s200": null
     },
     {
       "d": "2026-12-03",
@@ -1613,12 +1604,21 @@
     },
     {
       "d": "2027-01-01",
-      "c": 0.748,
+      "c": 0.7292,
       "o": 0.7388,
       "h": 0.7548,
-      "l": 0.7367,
-      "s50": 0.8424,
-      "s200": 1.1415
+      "l": 0.7223,
+      "s50": 0.842,
+      "s200": 1.1414
+    },
+    {
+      "d": "2027-01-02",
+      "c": 0.7206,
+      "o": 0.7291,
+      "h": 0.7292,
+      "l": 0.716,
+      "s50": 0.8363,
+      "s200": 1.1389
     }
   ],
   "levels": {
@@ -1646,8 +1646,8 @@
     ]
   },
   "version": 4,
-  "updated_at": "2027-01-01T20:50:30+00:00",
-  "score": 41.3,
+  "updated_at": "2027-01-02T01:57:46+00:00",
+  "score": 42.9,
   "zone": "vigilance",
   "zone_label": "Vigilance",
   "weights": {
@@ -1661,58 +1661,58 @@
     "news": 10
   },
   "components": {
-    "trend": 82.7,
-    "momentum": 30.1,
-    "leverage": 50.3,
-    "volatility": 12.8,
-    "liquidity": 7.9,
-    "sentiment": 81.0,
+    "trend": 87.2,
+    "momentum": 31.6,
+    "leverage": 59.0,
+    "volatility": 17.7,
+    "liquidity": 7.2,
+    "sentiment": 88.0,
     "events": 0.0,
-    "news": 45.9
+    "news": 26.0
   },
   "details": {
     "trend": {
       "xrp": {
-        "sma200": 1.1415,
-        "dist_sma200_pct": -34.47,
-        "sma50": 0.8424,
-        "dist_sma50_pct": -11.21
+        "sma200": 1.1389,
+        "dist_sma200_pct": -36.73,
+        "sma50": 0.8363,
+        "dist_sma50_pct": -13.83
       },
       "btc": {
-        "sma200": 67930.1135,
-        "dist_sma200_pct": -28.05,
-        "sma50": 53071.088,
-        "dist_sma50_pct": -7.9
+        "sma200": 67829.9405,
+        "dist_sma200_pct": -30.51,
+        "sma50": 52617.868,
+        "dist_sma50_pct": -10.43
       },
-      "xrp_btc_ratio_sats": 1530,
-      "xrp_vs_btc_30d_pct": -2.73
+      "xrp_btc_ratio_sats": 1529,
+      "xrp_vs_btc_30d_pct": -5.02
     },
     "momentum": {
-      "change_7d_pct": -8.6,
-      "change_30d_pct": -19.23,
-      "rvol_7d_pct": 31.4,
-      "rvol_30d_pct": 75.5,
-      "volume_vs_30d": 0.7
+      "change_7d_pct": -10.37,
+      "change_30d_pct": -15.15,
+      "rvol_7d_pct": 23.5,
+      "rvol_30d_pct": 69.7,
+      "volume_vs_30d": 0.5
     },
     "leverage": {
-      "funding_pct_8h": -0.001,
-      "funding_avg7d_pct_8h": 0.0024,
-      "oi_change_7d_pct": -7.47,
-      "long_short_ratio": 2.84,
-      "liq_long_share_pct": 70.6,
-      "liq_total_usd": 288934
+      "funding_pct_8h": -0.0015,
+      "funding_avg7d_pct_8h": 0.0021,
+      "oi_change_7d_pct": -16.56,
+      "long_short_ratio": 2.82,
+      "liq_long_share_pct": 100.0,
+      "liq_total_usd": 794315
     },
     "volatility": {
-      "btc_dvol": 57.8,
-      "btc_dvol_avg30": 68.1,
+      "btc_dvol": 64.0,
+      "btc_dvol_avg30": 68.4,
       "vix": 17.69,
       "vix_avg": 19.87
     },
     "liquidity": {
       "whale_flow_score": 15.0,
-      "stablecoins_7d_pct": -0.23,
-      "stablecoins_usd_bn": 278.1,
-      "btc_dominance_pct": 54.11
+      "stablecoins_7d_pct": -0.19,
+      "stablecoins_usd_bn": 278.4,
+      "btc_dominance_pct": 53.74
     },
     "whales": {
       "log": [
@@ -1756,12 +1756,12 @@
         "accounts": [],
         "auto_richlist": false,
         "tracked": 0,
-        "updated_at": "2027-01-01T20:50:30+00:00"
+        "updated_at": "2027-01-02T01:57:46+00:00"
       }
     },
     "sentiment": {
-      "fear_greed": 19,
-      "fear_greed_change_7d": 4
+      "fear_greed": 12,
+      "fear_greed_change_7d": -3
     },
     "events": {
       "upcoming": []
@@ -1772,192 +1772,192 @@
         {
           "key": "trump",
           "label": "Trump / Maison-Blanche",
-          "score": 66.2,
+          "score": 33.1,
           "tone_24h": null,
           "tone_7d": null,
           "vol_ratio": null,
-          "lex": 66.2,
+          "lex": 33.1,
           "ai": null,
           "headlines": [
             {
-              "t": "‘We will not hesitate to take appropriate actions’ — Carney warns Trump over a 35% tariff on Canadian cars that officials say could cost jobs",
-              "src": "Investor Junkie",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ0ctQzUtVXExUjJlV1RJZ2VJMlRON3NPdVBFYXY1b2xjTnFJSnZ4MkJZUXdSUnFxT0pDU2Q0X1puMW53akZGT29wMnJaMTZjOEZGNFNNNjZXQm5ZNnBTSUVwakVQUFNkaE5kdUFEM0pQMGJFbTk2UkNsX0RaYlJQN182bG5KempPbHZWUFBxVzRxdw?oc=5",
-              "age_h": 0.2
+              "t": "Business leaders say signals ‘not good’ for trade deal in wake of Donald Trump’s new auto tariffs",
+              "src": "Toronto Star",
+              "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNFRTZjBTUTg1SEhLYWtTNUh6ZEdfdTI2N3Y5RHJsYXhsSzFGaWtjVmxBSnFETXdjWGw2dUpmaW5LWFlwYVdMU2JsRm95Y01BblpXOXRTMWpvMkVDWWs0cVRvXzNhQ3FHS2MxR2E5VG5GVXU5LS1aR2R1Q3F6aXNLSm9xcjk5b0Z3LUZQODFaZk4tYUl6TFBWSE5SUUk0MWtUaU4yakpBSXlCYTZPSGI4Wmx3WlhheEQ5ckRrS05pdV9wNDVNbmctaXZUb2cxQmh6WGhTVERoeUxZQVZUVGJ2U2FPaVg2LURUUVo2Q0I0SHgyajJtTWJfS3lySXZBVE9rWDRrQlRn?oc=5",
+              "age_h": 0.4
             },
             {
-              "t": "Opinion | Trump’s Cuba rationale exposes the contradictions of his tariffs",
-              "src": "The Washington Post",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdG1tT0Q0THEyYnVJR2dKNi13aHhzWGROMHZQY1J2ZEROUHp3OG51OVZIZ1A1MTVmbU1Yc1RNY2xWeE40eThLV1N5RWpJUDlNbk5zazdlQlRsVkxmZDh1RVRZMkp4dHl0WlNsM2VmQ24xMmFXNDhNdVFFbTF1aVJkdVdQUmRzVkpqeDdnRUoxRW5kYTNDdEZtdVd3b1VPa0kyMzJneWE2aXBTWkti?oc=5",
+              "t": "Democrats vow to challenge Trump’s tariffs on Canada as they prepare to take control of Congress",
+              "src": "The Globe and Mail",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzEtaGRSa3E5MEhUN0FvZlU0VlpMV0MtdVlDb3FwOTRxUTI1QzBCMy1PT0E0elE5b0M2SUlkVDFEQVJ1NWFEeXdJd0NtLVNEZGJKUDRJci1HRThUcDl6VEVGRmxpQ0tibEk0NVJFbk9pOFBoVU5nWDJFYVVwVG5hMW9iZXF5dk0zOGlGWER0RzNwOXJuaUFMb0pDcDIwc0NN?oc=5",
+              "age_h": 0.5
+            },
+            {
+              "t": "Trump Raises Tariffs on Canadian Cars and Core Auto Parts to 35%",
+              "src": "immigration-analytics.com",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRU9RU2dVdzEwenVkS1JWSEk5X0xSM0FiV0x3Y1hJQnh0SnFSbUcyajJJMkdnMGN3bE1SMV9IcDVSWm4tQ3N1NGRDUWdwOGR1bmhUdTk2S082TEZHVm1ZZzkxeTRSYlJvcTN3bExxQkptd3hBZ0N2YkJmT21xWDRVbjJoc3pSblFqbUl2Wm5xMVRhYkVjS1Rvd3pEZ1FqUQ?oc=5",
+              "age_h": 0.7
+            },
+            {
+              "t": "McDonald Rivet leading effort to repeal some Canadian tariffs",
+              "src": "WNEM",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa0Z5eFBzejJzNFdTREEzemZnSmJlc1FJTGw1bF9mWFByUHZjS1l0cm16c3FKaF9BOUhyaHNtTF9id2NoWWJFSUNWTF9ub3AzS2g4TEhiVm1zUkxmeHgtaW5nb3dTWnVkd3hjM0V1WnNVUkFMOWw0Q196V2t2MEZYeTRpYXRZVVd3ODJKTlZPdWhHTGZFa1HSAaoBQVVfeXFMT0xhLWlybGtwbmtHX29ZRm42SDdBRXBONWtPQkpCcGNwUjRXM2R6NW5qeV8wQXFveUZqbnpvMWh6Z05IaU1TWWdaYzE2Q2VvWGJrWklmZ053ZFRRRTNjY2NtZU9xYks3ZEs4RXFlVnc0bWlFVXZJLURBd1dkMVNpdnktcGNjbVZBV1RRUXNjWFJ0ZFdpUHFpaWFITFhmdWZNM2xCU3pSeE93S3c?oc=5",
+              "age_h": 1.0
+            },
+            {
+              "t": "World Leader Humiliates Trump Over His Bad Math",
+              "src": "The Daily Beast",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORG5SNExoWHR4YzB1bVpCSnU4bFRJSHhlZ1BvNTJfLW9fdXc2QldZM1pqMXY4YkhxTl8yd1Y2N0tyMHdYSGczRGI0c1FHU00wQjJvUnVDMkJUWUk3eERWWm1iR2pzOTFyYWVxNWRtMVdwSUluUkxxbFNaOUFob3ZRZXFFTQ?oc=5",
               "age_h": 1.1
             },
             {
-              "t": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
-              "src": "The New York Times",
-              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5kOUNMM1htcVdMRkF5RFRJd0cxU3NpdlRTZTZoNTFLc1pvN2tjRHNfcHFiZ2VOZHpVSnA1U1NqdWdCS0YtMHU5Yks4ZTZvODJibmw3cVZhYnRPLWotTE9fSjRwWGZULXJOMkhlMjU0cXpOV0I3WVYwRmtNZVR3aW1oMVhJbktVMVE?oc=5",
-              "age_h": 1.5
-            },
-            {
-              "t": "LeBlanc calls U.S. tariff hikes 'not helpful,' with talks expected to continue over weekend",
-              "src": "CBC",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUlZOXNpLUI3UlowU3BjdlJYcUh3UEE4RGZIbjR6bW1ORXFSc1BVVU9oZmNYWE04bXkwdHpzXzhQejFxMFdQN3NfM1dvRFpNUnA4VHlhd01iMnh1ZFJObjZVaHdVaGhVYjBFSTFlR01nSWI5dm15TkJFSl96OFVWUTU0SXNxR19O?oc=5",
-              "age_h": 1.7
-            },
-            {
-              "t": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
-              "src": "TMJ4 News",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSmZVTzlsUGdISEEyQWpJdVRtUWltSzlRZVRHcEhoQlBOVVhTNWNhRTlIM3FGeWVCVElNZl90YkdzaW1XR0NWSWNTZkh2Z242Yl9nRElTVFFqeTgweUV4WDJnN0JLWl9WSlNOV1dTVjJrek94UTdxRlNxc3lWXzNhcXM4a3QyenJ6ZDN0RTJVWU5XV2syTUxFNWVjQjhOWHFLM1hLMkJpelpIMUE?oc=5",
-              "age_h": 2.1
-            },
-            {
-              "t": "Canada is the real trade bully — and K Street is helping it fight Trump",
-              "src": "Fox News",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUFdFaFJOS3NLVENXUEpOa0VndkxkcnZLNVV1alg3cXVQUmFCcS05d3l3MzU3NE9fY3RVMGw1cXBjZW5ZS0ZZVTgzRmMxV3FMMVdac01od0JkSWdIUzI5TWNCZW1fZ0JiRUJPOE50QUhYQWpKblpodjM2QU12M2pMMlRITVczVi1aMU0yMdIBkgFBVV95cUxNRlZGSXlJWDc4QUswSEEtb0hBbXoxdEtvU2gwRWZWZjlXaXBLSDZ0LVhYZ0UxQlBzQkJqeXhteFloYUZsSXBTVXI0S0RZdk9hcXYxdGVYblVaZFJIaTVMUm9hVjQzemw5aVdqMmhDbDctX2hjYTJTSHhGS1lYQjB0S2Y1SnNvVTlwcFJ5NUlTc1RqUQ?oc=5",
-              "age_h": 2.2
+              "t": "Trump Raises Tariffs on Canadian Cars and Auto Parts to 35%",
+              "src": "GreekReporter.com",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTGh2akFKc203d2U3Mi1MLVNzV054VzZlRHZXNjdqd2J6Nm5MWUNBa1JFb2dOTzNSRFZBbXZ3OUtrR0RON0tzakQyS0todzdBNGJtR3NUWVNmYzByQ3hNTzZIOFZuWEY4NEh6eTR3UV83eVBBZmtFNDRPUXFaTDFWZThR?oc=5",
+              "age_h": 1.2
             }
           ]
         },
         {
           "key": "russia",
           "label": "Russie / Ukraine / OTAN",
-          "score": 23.6,
+          "score": 5.6,
           "tone_24h": null,
           "tone_7d": null,
           "vol_ratio": null,
-          "lex": 23.6,
+          "lex": 5.6,
           "ai": null,
           "headlines": [
             {
-              "t": "Latest news on the war in Ukraine. Zelensky: ‘The Russians are losing 50,000 men a month’. Kyiv reports breaches of the New Year’s truce",
-              "src": "Il Sole 24 ORE",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjlBOWd0aHFDWmM3TjI3VHNBS0dDQ2tHVlByeVB0R0o4dWZXMU4wSDV6NGZ5Zk5HS0dKNy1zbndBT1d3dmkzU1drQk9WVVZ5RWIxRjNDMHdGeTJ6aGdLWE0wZVQ1aUt5LTduTG9XMWN1Vkk1bjJickZWSEEzU05tTlBiMVRhd3VQMUo4OFR2TnVzN01xQk9neU9saWdLMzV3M29MWlZReW53dw?oc=5",
-              "age_h": 0.0
-            },
-            {
-              "t": "Russian Attacks Killed Six Civilians During New Year Ceasefire, Ukraine’s General Staff Says: 29 outlets compared",
-              "src": "NewsCord",
-              "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSl82dDQwUG9IdGtuV1psWWRmb3Rqbkl5RFZRTmhDYzRrMXhYWUlnUmQzaTQwZGFUbzlWRDNEVkMtRngtdHZEN2JTNTcyZTdaRHk1b0drUkxMSmdTclhuTk1kMWFEenhBZXhMV0ZtU3lVeUhBYnVnd3dsUEUxU0ZndkxhS0ZWX0Z3SmxzeG1VZVNtSEF3MVk4WnNFZEpkNkVxd3Z0MEpoUHZLU0NEQ2RPN2t4cXV2YllqZXl2cy1JZmozQTdJdUFFRjhTQk9oVGlLWWVKOUpUckRVUzhTenFVV2hPMnh2ZzU4?oc=5",
-              "age_h": 0.3
-            },
-            {
-              "t": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
-              "src": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
-              "age_h": 0.8
-            },
-            {
-              "t": "North Korea to upgrade its drones after heavy losses in Ukraine war, US intelligence says",
-              "src": "RBC-Ukraine",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT1lXcVRVbmwtS3lfS1o2SkljcEgyclRhNE9UeDJNZXVRX2QwTS1kRmd3djAyd21xQ1o5OFdEWDFEQ3VmdlRRcWVnSFBDMl9pY2xJZldMcVd5dTZpQVBLN2NHQldrZHFmQU5ab0hGOElDTGZTbS1EbHpVMGZRTkdOSUUxSmdtcGt0WldRVGVrY0xGNHItZGdJVA?oc=5",
-              "age_h": 1.5
-            },
-            {
-              "t": "Love, death and money: exiled novelist explores impact of Ukraine war on Russian society",
+              "t": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends",
               "src": "The Guardian",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWjZZUTkyMDVlWldZRlhiTnFiVFlfdk4wWl9SY2xvVWNKUDZIYUNTd05yOGdhVlRvLVhYUUE0RTQyTV9OYmdTSXc0OTFXSnZfZnVMV21aLUM2ZXV5U1hUVk9ONUtsN0YzQVc1ZWFXTHVGallFM2Q4WWxydlVaY2NLOGpzWTRHTkp0cS1XLV9nTGY0ZUxIM3dBamdtbw?oc=5",
-              "age_h": 2.4
+              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5",
+              "age_h": 1.3
+            },
+            {
+              "t": "Ukraine News Today: Breaking Updates & Live Coverage - January 2, 2027 from Kyiv Post",
+              "src": "Kyiv Post",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TdUVIR2xrN3JlTUpPS3RDUWUxN29ZYk5oOG1kS2p0X2NsV0JIMTZOZEludDdJUGlHc2JFWVdzUkk0emtNSk9vVFF6N25kZw?oc=5",
+              "age_h": 1.4
+            },
+            {
+              "t": "From Our Own Correspondent | Russians question Putin's war",
+              "src": "BBC",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVNnVEcF8xYjdnbUtiNTFwVDJkTzRMdmJHdTg4SHgwOGtsRV9MUElfaVIwQjN4c3BmamtQZmZqWlhONV9oOWV6TUIxN3VSMzJz?oc=5",
+              "age_h": 1.6
+            },
+            {
+              "t": "Ukraine derails Russia’s Donetsk offensive, shifts the course of war in 2026 — ISW",
+              "src": "The New Voice of Ukraine",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQloxX3RTOXlza3FGdDRGZUtSRmxWbEZBTDRXdDZ5UHB5cXdRbDZ6ek9WRFJLWjdPSUNpazQxT3Bpb1loeG9valZ3eTZxeTlJelJRRUFwN1c3YlY4UUg1U0x0TUR0bi1VRkJYOWtoeWwxQkZHWUtWUGlOTG9QNE9DdV9zaXNfR2RnNFhmVUlrSndoRlF6RTE0UlV3SUtxdG1BclkxbWFuRkkxOFdoRnFzNzJKdmtQMGxRcG9nQ3BNMVl1UWVweDBwc0U3bG15VWdFb0hRQ0pn0gHSAUFVX3lxTE5aLXNNbnNObHRYak1CdW9ybzhMV25WZldITGFGRDE2UXBuVmloS190eF9HV1g1ZkJCa0ZmdWN3cTkwUzdZX0Znc3ZETUVUR1k0eTl6dlh3Rjd3QzZXT09aZHpZTW5PN25tMnJZYVNTVzl6LTY5d2ZoOVlVMkZpZ0E2WWFrSWo2Q2hLNUpmYUlfMjVscl9HVW0yNFZpMFRqSThRMlA4QVRSV01Kbkk5QzFnQmQ4cC1Qek5aRkdsaGNHMTJqZnd1dUoxLVJ5eWs1YXd1UQ?oc=5",
+              "age_h": 2.0
             },
             {
               "t": "Russia Ukraine War",
-              "src": "Goshen News",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVC1wREtDc1YwbTFXTkE4aGxXRjZRaDRUMDAzOVdJSXkzd3dzRUhNRVlvbnNOYWR5SU8yWFlIczJXU3l2Y0N3U3pSUmlQNVVHc1c3eUNtSGxDcjBVbENwbVhHcFRUVWhkZS1Vb2hubFFLSGxnOVE3Sng2VFVNZFhOMHRSRmxrRHNtVkQxZFhjal9KVGNoUWlfamVWNDcxYjNHMlJENnVSamowTWF1Q285TGxn?oc=5",
-              "age_h": 2.5
+              "src": "TelegraphHerald.com",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRkw2U1ZKVThDSTJIN2tJNzFYbURUSGFBM2JjcUdPT0hHZWdWR3lmZjc3V0E3Z09vZ3dNMExPNWh6Mk5Sa2Y5Vk1xMWh6RTVxaDI2ajEtak01Y05XSlhXN3VXLUVCVVZZTE9penA5Q0kzemJadjVDeE1UYWUxWi1IRldKR2IxLWdHTDA5T2x1RDlKemhMMjh2QQ?oc=5",
+              "age_h": 2.1
+            },
+            {
+              "t": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+              "src": "Al Jazeera",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlptQlNVZFZMQWg2YUV6VEh2TGlISmcxTm0xdjZuZHkwdG5sQTRCb2pLVFBXa2JTSUJKci1FemdxWnZJQ18wSHlZNUtfVmlJdjU0d0hfN1JDWnJta0J2NTN4cmRieXRoS0JJeC1CcFhLeC1ESV9iQnIyMUpoY2E0WUt3RWdVSTJMUUFleE1LSzdEVjJEQVdpT002aDFQOV9pcGJ6eTVNWjRZUdIBrwFBVV95cUxQWFJZRHVaZkNlbk1jRHllXzF4M3ZlMUFWdjRkS3Z4X3ByQmZDb1poY0tDQm5TTUhvSHNBMS1odFh5Z083MDhvUFNDbnI0TEd0cnJkWUlwRHFRRk9vN3RPNjhhamVJMmtGY2ZUSmR5d2NjbHkzOEE4eXhuaEZQd2g3VVdxbWYyeUZDMzdmckJ3MjdGbzVjTng5WXllcVZUZXFXUUtscmtRTnN4cnN1ODNF?oc=5",
+              "age_h": 2.2
             }
           ]
         },
         {
           "key": "china",
           "label": "Chine / Taïwan",
-          "score": 60.9,
+          "score": 29.2,
           "tone_24h": null,
           "tone_7d": null,
           "vol_ratio": null,
-          "lex": 60.9,
+          "lex": 29.2,
           "ai": null,
           "headlines": [
             {
-              "t": "Why has the US banned Chinese cars?",
-              "src": "The Daily Ittefaq",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5STnA2TDlmd2NKMEZvOEwxT0hDQW5UYURwSE15Y29IdVJteWR6Vmx3eUVvTzBaNndQdUp2TXoxeVZFckFTQml6TlZ4dEFwc1F0NE5NNDlWbERUWklZRHE0S1cxcGQ1ZFpBVERwUE02ZjNvcm0x0gF6QVVfeXFMTVBWRDVVRXJqTXpEZlZKdjV2bkNIWm14MWtnUUFjLWtLX0xQOFhvcTRuT0ROTUJRREFzNmt5anI0UWJUcjU5UlV0SlpBZ0lOMTFDN2N0RWhGVWJyVE50c0N3NUNZWUJzSDRvQ0dLSTdCWHQ3Ni1iSWY4Zmc?oc=5",
-              "age_h": 3.6
+              "t": "Carney vows action against US tariffs",
+              "src": "China Daily Global Edition",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT2Y2R3VNdGtwR2RZNlo5Y3Z6U2QwSFowZkVobXg0eEhLWTdrX1RNRXNYZWNqa0VBbGJUbXRmZ3hrUkZ3SENHeEh4aG82aF80b01JQ2YweXliR2lMV1dSbV90X0lhaHY4M3I3TmttUHJieGZvMHRiNjVvM1Y4MWd1Z1Jn?oc=5",
+              "age_h": 1.8
             },
             {
-              "t": "Ramaphosa Administration Turns to China, India, Europe and African Markets as Trump Administration Terminates AGOA Benefits",
-              "src": "Free State Central News",
-              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLVl1QktWZkQtdUNiWE9yZHRDcldCX1doRjl4T01yeDBNYW1KYy1lanExRXplSFF6V0kwSlpJV0x3MjJxRGRXaGlTbDdnVHkzU19BME9NdG5ZYXlhOWduQ2lDXzJ5VmVXVmZiMlBPMlpmeDVnZnJJazQ2LS1PSmJtZzFwTGN3bzh1Y096Q1phSy1RUFFOQmhrVDc1bFVnaTdGbGxkc3I5OVMzRWZXSTgyVlVNNmdyUDE0Q0dTY2hLMlR5Y21WN0pVWm5VRkY5NWhoMXFJRjZ4M01UMmVHZFE1S1NB?oc=5",
-              "age_h": 3.6
+              "t": "China at the wheels",
+              "src": "The Times of India",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeWljQ3BHanAxWncyT09UUU9HaUhnaFlncW50YTJFbEQ5cDdrdUs0eTNBX2hwN0NpTzdPYTloOW9QazdIaVQ3bV9sbjZXUmZRdkowY2lSeXFhQUVlMjNwRTRuZlFYdVFxcjlUVk5wNVc1bmV2V0RZcFBOSm1oZDN1UGxCMHJ2ODFkQjNxODlRRnctNHc1TTFXWkYxRlNRbGE4c211dXpwSjhXd9IBrwFBVV95cUxQZkx3ZjBGU3dUaEJUbVlyNTdzY3NldDFjYk13REl2eGx2VHBFWUtYaVVyenVkRmxBVWxRb3JVYndKRXpxLTQta1JZOTBoaVZsdVFFcWxObTRycXZhMkFyN3F1Qmp0UDRLVXl4TWRhb19qZHdZRGxWNWhBVDZNUFplalpwM1RQUmYwZkFndmtFUXRyTW52YldvRENZTmRYMEtTUTl4a0Q1NjJsMThSajQw?oc=5",
+              "age_h": 2.5
             },
             {
-              "t": "China vows to retaliate against US chip export controls",
+              "t": "China vows to retaliate after U.S. bans Chinese cars for at least 15 years",
+              "src": "CBS News",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YREhraWRfVHhKaG43bEVFZC1UbVlGT3E5WkpDQjM2UmJGaEZ6dVhjOVRuM20yd0xSTm4ydm5sc1ZWdVhnQlhPYVlGczA0UE8weXZESl9HQnNWalhsdDkxbWJkV1VGd0hfeUQ3dXhCNkZkOFNNMVBfMlRpcFdHSDQ?oc=5",
+              "age_h": 4.1
+            },
+            {
+              "t": "China-US trade truce extended, Beijing repeats warnings on chip curbs",
               "src": "AFP.com",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lVFlIREdMMjFEdUJpM3lOZnJ1YVVJWEswVnY4NUxNZ0VwVDF4Tks2R0JyMVVHY284aXlESjRrVk5ZZHZxQnlDUXNtbw?oc=5",
-              "age_h": 3.8
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41dzdyOTVlVnJ2R0JYYkZiM2QxMy1RS2E2LVhBOTd4RDFxVndaMUE5OVpUdmhvbzFxRExyYm9LaWlvWnpTeW9nMkh6UQ?oc=5",
+              "age_h": 4.5
             },
             {
-              "t": "Trump greets 2027 with new tariffs on Canadian cars and auto parts",
-              "src": "WBUR",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZEJVUXFlSnpDU2lwNUZjZjYwUU9kcDdwLW40ZEVDeERUeWcwemZ5azBWbUdUSXh3RUtWb1kwOENmNHZjdGlvZDNBMXJneEF1T3hBcXotcWFHa3IxLVphVlJ5SDBKSGh5U2JtYUJGbWc?oc=5",
-              "age_h": 3.8
+              "t": "Korea's exports forecast to top $1 trillion amid AI, tariff uncertainties",
+              "src": "Chosunbiz",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiMnc1NWd2cjMzQVZKZEE2cTNvWndqTnROc1VtNkpyTllTNmZBVGpsdWdSXzdJMU1LbnJjZmJBWU0xZHd3VHNTTGxjaTU2d0hSek5SYWtueEQwVm9jRE9iRG92WjdKdjJROWxjSWpiOGJsU3k0QjQtVS1hOTNJQU3SAZMBQVVfeXFMTzV0eVY5VGhLWVBydWE3bkoycHdpb1hYS29nbk1WNUNUa2Nkd09yUGJZTnlyeVZYd05hdmsxUDZ0NDRXUTBlWTJDbWM1Y2c2ZUFQaTFpbHZ6Yi1KZW9TeWFob29xdThHNDZodzhEVFUzcW1vV2lrajdxVEp6MWw5TGgtZU5ibGxPaURLcGc0RnQ0RTFZ?oc=5",
+              "age_h": 5.0
             },
             {
-              "t": "Trump raises tariffs on Canadian cars to 35% — one day after signing ban on vehicles from China",
-              "src": "New York Post",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMXpLd2xxYlVnNlFTV3RaV2QtbGdQS2xnLVBhMFJ4M2N4NzJnQzl5RXZiRkZFUXlaTGV5cHpNU21fdkEtemR2TlRvZC1KM2FjU1FWemlFUkl0WVpLZmN4d2tPckw4QjVjSUlOaTFKZ1J2b3dRYjJDSzQ0c0U5SmJyb2h4eV82anZuN0pVUk9oY1h0VFlUZTVldkVtdGZCejc1ZXRtQUpLTTRfT196V2poNUJiLVJ4T1dna1BpNlQ2aWJPclpyY1V3d3dVNHo?oc=5",
-              "age_h": 4.4
-            },
-            {
-              "t": "Trump raises tariffs on Canadian cars to 35% — one day after signing ban on vehicles from China",
-              "src": "AOL.com",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZEd6c2p6SGp3c3F3VE1OVUkweVZiMlVQd0dhaHZrdVBVdVk0REtVcjJSUlpmRUthUFdiN3dMSGFlQjZaSFhBb25wM2NrUl9EQUNFakhTUm1nZTBYeDVCcGlFUE15cWVnLVltcW9RODROaXhqOG9sWVo1dmZNcUUzcDl6ODQ?oc=5",
-              "age_h": 4.4
+              "t": "China Promises to Hit Back at U.S. Car Ban but Won't Say How or When",
+              "src": "EVXL.co",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ08yVTh0RW5vb0N3TEZ6UVNaUktWOFluMG44X2VmT3VGRHREaWlxOVBsYVpKRXZ0ZmMzblQxT2pHcjIzNFFqVHpMQXJhVEJoVWpuenVpLVV4T1ZIX0s5dTZERzAyaEtob013SjhLdmxvVmhrT1o5aFB2cmVjd2ZVdEtFOGVycHVZcFY0?oc=5",
+              "age_h": 8.5
             }
           ]
         },
         {
           "key": "mideast",
           "label": "Moyen-Orient / pétrole",
-          "score": 42.5,
+          "score": 80.0,
           "tone_24h": null,
           "tone_7d": null,
           "vol_ratio": null,
-          "lex": 42.5,
+          "lex": 80.0,
           "ai": null,
           "headlines": [
             {
-              "t": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-              "src": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-              "age_h": 2.1
+              "t": "Iran strikes: Hormuz sent NZ diesel up 97% in 2026",
+              "src": "B2B News",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRDZnakVzMVVkYkliOWFPRGlUYllkemNKWEtxMnQxUnFFZjFVXy1OZm5RU20xOUViQVY3TmU2MF95MFFSbnZ3bjFyNHlYU2J2QUpxSjlRWkFUREc4TTFBVHJuSW5haTk4NTh6ZlpaX29YejEwMklXd3ZzdEd3UUFVSGtVY1RVek4ybEZlQg?oc=5",
+              "age_h": 0.2
             },
             {
-              "t": "Supertankers Explode in Strait of Hormuz; Trump Faces Weapons and Energy Reserve Crises",
-              "src": "نورنیوز",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMGNoQkpKbUhaT1JDQjJEN0dwWUxhbDQtYXZhQUZILVIxRjdMcVpEWElJbFpTa1ZqVkRMOTY4WFRpcC1lWFRXMk14RHQ3TGdEZ254RUxka3JwRnFZLXF5aWZBZWp4MW1mN3F3NGpaZjFHQ2pJVHNrdzFWT1FOc2hvNFI0R2t6Z2w0azJUbGcwY1UzbVZWTy15UFh2eEhEM1p5YW55SjlzWWJiYTJpb01kcGtGWmZBSC10d0NScUN3?oc=5",
-              "age_h": 3.4
+              "t": "New Year Opens With Renewed U.S.-Israeli Strikes on Iran; KOSPI Faces 'Oil Prices and Exchange Rate' Double Pressure on First Trading Day",
+              "src": "BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTN0ZlQTRyV0hHeTMtNGJXbUVVaE1JY0p3QmdDcXJabHI0UmJSMTBfZktlM1Eta1JUSDdFOFBMejB1aFBlbThjTnBxczA3a0g0S1lRbnJFRVY5X2lKUmR4c1lpQVhncWYxRXk0bTR0MmE1dGF4QVE?oc=5",
+              "age_h": 0.5
             },
             {
-              "t": "Trump says no strike on Iran is imminent, as five foreign ministers plan to visit Tehran",
-              "src": "3News",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYWFsWFFWVS1Pc21kMUVJdXBkbTdMU05MU2F6OTdpeXhjZTZ4ck9VbFpqZWFEcFhlU2hUZTliaGV4ZHk1LWFvd055WmdVc1Npb0hGX0JXTDdqbXBUYXl3VlVDVmYzZEJyUUFCOExCU1RHMndpRnNqNzg0cXhLLUY4VmdYMEppZTktejlv?oc=5",
-              "age_h": 4.7
+              "t": "Trump escalates Iran attacks, sending oil prices higher",
+              "src": "Politico",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGtMVDZ0b1FLLU9qaTFKaTE0NmFadWx1VDdIckNKaFd5VUU4MG91VWJzZVN4d0FUOHhZSnFnM0NoN1FmbzhGaHRRN25vTTRBNlRjOUF4aENvTHpKUW9DVkd2NnU1OFduVWZMbHh1dWFlaTVYVWplTlVOanVqY0xwREszODl4R1Q0dlpGS2FhNA?oc=5",
+              "age_h": 1.0
             },
             {
-              "t": "Oil Prices at Near Three-Week High as US-Iran Peace Hopes Fade",
-              "src": "EnergyNow.com",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPelFMVUg3TmhGN1ZXdnVQODdKYmRzTzFvNG1DWGYyYVdmLXk1N1NvcDBwNjhROWJ0SEJYNTNjQWpmOERSSjRXRjVBVm00eFFYSjhEMVlwM3IyOWNjZmNlYW5MOUI2ZUJoQXhkWUtwLVg5VnRhQXVDOXl4aC1qM2FfLWwwZUhTRm5ka1c5UnVhckltNlhveHNlYXR3?oc=5",
-              "age_h": 6.2
+              "t": "U.S. Resumes Large-Scale Airstrikes on Iran; Oil Prices Set to Surge Monday, Stocks Set to Plunge",
+              "src": "매일경제",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpMGp2STJjNmJlLTNlTFFJa2RRVlhmQ05PMlVJbWN5VDF2RWt5SWFwM2pLSXJoNDhIZEhSQXIybVNZZUd1NGFnaEppUV9Kb2tZb0E?oc=5",
+              "age_h": 1.3
             },
             {
-              "t": "Bessent Says US Will Impose Toughest Ever Sanctions on Iran, Urges China to Cooperate",
-              "src": "EnergyNow.com",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOE9jNWJTNmd0ZWRZclpWbzJiRng5ZkxjSjJhcnMzUjZ0b18zdXJMLVV3c2pRSVVPX3J3ZTdKbWMxem1ucFhJZVNFMldUUlU5QTdMeHQ1WDJvem9IU1dvbkRBUWRYU1QtNTFvcktxV1BpY3ZIa3F2Mzh5aXRObjJEdUprUFFrb3J5ZGVGMy1pd3ppRWZvazFkbDlnRXc5NC0wUXFaVVk5NEphY2VYd29oMXFENHZpUQ?oc=5",
-              "age_h": 6.2
+              "t": "US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption",
+              "src": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb3MyUkF3M1ptbmx5WVpDXzZlcVU0LWNFZEJXd0hKUlpaQWtPbHRzcTVDRnlZSnNqUGZtbGZJLV83SDFZQURJV09BQkl4MVFIWkZnWmF1Z3BVajRNajNkc1llM0VNX0pZNURvbjhSUVNfenI2RjEzTmFtdWk4LVRSTk9Wb21IOExSa2xob1otaUVkSU5Nc1pIMUdnV0p4S19oVHUtaVRha2tLLUhOS2ZfX0tMMmxHUGZ4bEUwY2hkUUVnRXJPNGp6d2lsdktFY0hXWHowRU01a3NzZ2VxZ05RZ0lNLWpJMFY5NWw0RlJESQ?oc=5",
+              "age_h": 1.9
             },
             {
-              "t": "Bypass the Strait of Hormuz? Why That’s Not So Easy",
-              "src": "EnergyNow.com",
-              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHhsUHMtRFR6c2FKbExXT2dhTTdxbzlyeTF1dUVucjdtemlRdnk2V1JIbHpuallkdS1fa3pJUWxmWm95YVZ0ZGZaQmlvdndJMmJuWENOYTJPU3hmaTZpUHZON3FZNG80RlFwb1EzNVVXQzZZTWNKQzEyTHhZYTR1Sk13NGFUTFE?oc=5",
-              "age_h": 6.5
+              "t": "UK pulls its embassy staff from Iran as Tehran prepares a five-nation security summit",
+              "src": "astig.ph",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XNW83RWVydm5wU2xmZWJtbnY4VGFFRlFtSUUxRFlzMjR0NExMQ1pnZEpNdHI0RVdrX0xJeng2M0xlOE4tNE1XSXVBRXlHX2FGQUd2RVJEWVlpSTlFQXhwamtUQzQ0eTQ0MW9HYnVvREJqNkU3RXdBcA?oc=5",
+              "age_h": 3.7
             }
           ]
         },
@@ -1975,54 +1975,6 @@
         {
           "key": "crypto",
           "label": "Crypto / régulation",
-          "score": 62.2,
-          "tone_24h": null,
-          "tone_7d": null,
-          "vol_ratio": null,
-          "lex": 62.2,
-          "ai": null,
-          "headlines": [
-            {
-              "t": "Gemini Predicts Where Solana Could Be by the End of January",
-              "src": "24/7 Wall St.",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcGFmaW5CUlpWWWtvRWN1TlliTk1HS0paZGM4eTRQYWxsdklKSFR4RzhYWFVMWk13T2hvY0NzajgtQWVWVngyWTdjeUJ0WGZhb3QxRzhCd19EU2xreS1fSUlqbFlhOExQY0ZsLXEtVUF1VXRmelBjNVV4U1FjcFktX1B4QVg3VDc0RUVvN0VXNFpVZWo2dHhlUHZRcVZHbUQyLTE5NktCNmkydzhSSGxYQ0xBWVhNQUdkUkE?oc=5",
-              "age_h": 1.1
-            },
-            {
-              "t": "ChatGPT Predicts XRP’s Price if Its ETF Assets Double in 2027",
-              "src": "24/7 Wall St.",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcjZ1bTdSaVhSLWMyNkdIWVoweTJxTWNaczdHTUJVeFNZcnVOLUpFMUk2S0dlMHF1MGViMWtJcF9GdHlMdW9TT2lVVUJYMzJQVi1CVVVrSWlRRHBlMVBlTkNwMnpreHE0aEZvSGliLXREZ0RPR3NrYW1SN29seDNBOG9mSDRiVjJDR3BBVjhncW1CbWZwMWZpUXF1RmJlSUFTN0l3Ry04S3Zockt4S3Z1Q3dSY3pVcFhXc3Nj?oc=5",
-              "age_h": 2.0
-            },
-            {
-              "t": "XRP Ledger Tokenization Reaches New Milestone as MPT Count Surpasses 600",
-              "src": "Kriptofoni",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZQUh5ZERGT3J2dzlmb0xRNEJOZlJYWDVFMlVrVlNYYlkyeXlsajZhcHRRNkdSRHp2cndyN2pWcXVTYVR4dnBKcVZsZE51YVU1TUxHRXc2UW0tOW54SklSMWVxdTUwQTMzbUVoV0NNbjdvaW5fRU1sSUFDd0p5NWM?oc=5",
-              "age_h": 2.5
-            },
-            {
-              "t": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
-              "src": "The Block",
-              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV3NfcmxIYnhYQTRNamVDd1F4Q2FTZUlKanBpSVZ2QnFnYjFYRnNLbDN2NVpGb3J1ZE5kTDNSRnE0Q0ZON284enlGZHQ3dFZFSVJRRzdWTG1vYkRPQy1XTkpUNEMtbEsyWmlpNG84d2ZCU2IyV3RqQmJxdHY1anVvTUxYRGZKYlZfTEFtMG1zOG4zci1fTFFHdkF4N2NPSXpiNTlrSllLZzVzMmg2THRrVnBOMU45NGRVd29VV19fWEg0UW1ZczJfQ2pOMA?oc=5",
-              "age_h": 2.8
-            },
-            {
-              "t": "US Stablecoin Issuers Face Criminal Penalties From 18 January",
-              "src": "Altcoin Buzz",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9peFctaHBOVi1aQnY0NjNLYzh6RDMzVktFclloeTI4MTVrdkNQdnd3c2hibW9teHRUanRSeUZfb0xCLVV1ZG5pOU4zbUI0V2RVMXY0VkJ1YXRONTlyejMxQ3pBbF9FYkdmM1VxazFmVHBONHNYVl81YQ?oc=5",
-              "age_h": 3.1
-            },
-            {
-              "t": "Prediction: Could XRP Fall Below 70 Cents in January?",
-              "src": "24/7 Wall St.",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV1czSjRFYzU3bTl3LXYzVXltQVQ1VTBnVkdZajBsYm1FcmY2ODAxRE9RZ3dqOFVqd1Y5VE95RUdRQkZ5U1c2VDM0UlRxUzNWV3BjQjdmQTZjT0lxbGV4WVFsQmZHd2ItRkhZajJqbTVOdXRCWGEwTlA5YlRKaUNSdjFaNWpKUXhHOUs0Q1k0dWdMLXpkV05SMG81U0s1OUgwVHJKVFA0WV8xTW5zU2g0?oc=5",
-              "age_h": 3.2
-            }
-          ]
-        },
-        {
-          "key": "ai",
-          "label": "IA / tech",
           "score": 0.0,
           "tone_24h": null,
           "tone_7d": null,
@@ -2031,95 +1983,142 @@
           "ai": null,
           "headlines": [
             {
-              "t": "Can Hakeem Jeffries pause AI? Not on his own: what he called for and what it would take",
-              "src": "Nacionale",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN3hpT0NIMGlVclhlOXBHYWNuS3U5NUVzaThJckx1M2xqMTRHQTg1ZUpRdVNlM3VwU3JpbjJUdVloLXRBUlFUekFpMWhwS2F5NFhIaTlQVF83eWprRUNWenRVWnVsbWdMeWxUSzQwSlJLZUNvc3JBRUZSTTA0M0JZYWRhc3hER0ZqRnMzN2Q0cWRFRUU2d0Z1X19tN0d1N2VHT2gzcllSbzVNYXpDVmNFb1VwVVBLcExhcEE?oc=5",
-              "age_h": 0.4
+              "t": "Prediction: What Would 500 XRP Be Worth in 5 Years?",
+              "src": "24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPenc1TF9oNVBLbXBwSTFHNFBIc3dnbERpRGUxUUs0dTE4MHdPYmtxcGF4dUFSczVBUEhQZVFyTkhCZXBoUjNXRTBFWnY4TXVvRnRyWkxfb09KMXJTYkFYZjdoRld4em9zckxDX09aSnlVN3BEX2FPVVlYX3pDczU1R1ZhSmVtV0RWMUdEY0xnVGlnRFFZT1QzaXZBWU00aHp4UWVMNDByTDVpMWpJ?oc=5",
+              "age_h": 0.7
             },
             {
-              "t": "Big Tech Showdown: Next US House Speaker Wants Advanced AI Development Paused",
-              "src": "Times Now",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbDZzclRUbmE0MkZHOTZ4Q3NPbkFrWV9sdFdENld3Z3MyeEhyaktyUUVVZ0VvNFFRT0RocGpJaFlqSnRMLW1oN0FpMUg2M2F0TFdoQUFLOG0tVnh0eUJpcnJnYzdYdmZ3WXVFSWgtdHdTcWJmWW9EQUxpNG5DME11cUpRMk1qZnFneGRlQnRCQ1YyZWFQMlBHYi1Nd1RFYXIxM2pzU1BlWFBfSGFNNkotRHRPcnRRamVqSWJfYkxQemNRZy1SWDM5T9IBzgFBVV95cUxOVUc4bzZyUV9LME1WT0tWcTM5a0NmRkZTNjMtTE54Tkg0b0hmQzRoMV8xR0xPRDBqRWxaWDU5ZHc0ZDdVZkZCNloxei1BRUZueHY3czF5MFAzQVBVMnUzZWRQR3BWTlFCRUlKdWtGXzJRam9wOGVzWlJOZ3VXZ015OC1NQjJNcDRjV19keUNnRUt2WlQ3R09USXQteGFsTVJkQ2JETDdCU2xZTzFSaU1KbTF2M0lJa3pPMnRYNzRzQkppTnEzSlY2OGgyQnI2QQ?oc=5",
-              "age_h": 1.7
+              "t": "Which Banks Use Ripple Payments, and Do Any of Them Use XRP?",
+              "src": "Howl.link",
+              "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE94NXh2c1VWaU95aWtKSG85ejBUZzhXOWZmUjczdkhTejVBd2JLQ0E5M05UVnVOTmR4SlJV?oc=5",
+              "age_h": 1.9
             },
             {
-              "t": "Incoming US House speaker Jeffries urges AI pause, FT reports",
-              "src": "Fort Worth Star-Telegram",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMXBCeFgxVngxYU9uT0tNYVpXcmhVZ2ZLYWxHXzdYSzItdHVrQXoySXMxbUZuSm9MU01YVGVIQTQzTW9rYzFfM0dqa3NwR0ZCalh2U1NPQlUyMWMzVURDZFc5SVlkNUFMa2hFaFlxM2J4MWZ3Skx0V1hzWlU3dno4c0F1aVo?oc=5",
-              "age_h": 2.3
+              "t": "What Could 500 Chainlink or 5,000 XRP Be Worth by 2031?",
+              "src": "24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTUpkYXdqaXNHY1NiRGlmMkFuR1ZydFRVZHUxSjF5MWJQZVZpX0Mwc3ljNmNRVTR2WGtUb052eXdjS05PcU5PMll4ZmJRd1c2aVdTejRfNk1IcGhXQmRnaXI1eEFNbWNXWHIyMnNkVnlpME5PSDd0OGVUbkszaDFXdlNyV09MNXlsaE1CRTl3T3M2clgtaGlRNTNHQkF5Nzk5MEstYVhXOXB3ZmsxbV94ZFpn?oc=5",
+              "age_h": 2.1
             },
             {
-              "t": "China Drafts AI Law With Provider Liability Rules",
-              "src": "Demokratis.co.id",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NQVpSU3BxQmZEbkhMNmFQbVhUaGhOOVFWRkNhZVRaZlhJckVmazVKZUNvUFMwWXY1bkNPMEhTVEM1QjdMLWUwNDhGQ1UtaEVJNmdpYW5ubXdOWFhJZlVDaVJlOUlNbTFSMW84?oc=5",
-              "age_h": 2.3
+              "t": "Stablecoin Adoption on Solana Expands with Key Partnerships",
+              "src": "Coinfomania",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUlJIUHRDakY4Ny1uZ2hiUnQxTGpqNVBGVkFDYXQ1dVBkamE2XzMtZnlnYUNoMVg0YmdpWTdyTjhnTldBYmY1NDRxcVVLMGNjcWpvMFJDeWl0S1lzNUJwRGFSQ0RBQkRKTUlpeDViUWdGNDk1TWYyN2ZiVmJFRXpKbmZubnQxaVNPR3NIWQ?oc=5",
+              "age_h": 2.2
             },
             {
-              "t": "Incoming speaker Jeffries calls for a pause in AI development",
-              "src": "The News International",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTHpHYmJ5SG5jNUNCcXk2T1pTSHFnZDNXLVRKcFl1UmVnd3k5OUxRZV9RTVEyb1V5blVzcjFTTWlnSjg5NWphbDFlMm5SaVNZOUhfdmd0ckRXRXphZzZVNE45ZWxDWDVfRWJaZGJjZXpmLUZYMjc5QnVZWldSOENYMDhSbmtkT0tWcXFmajh4d1hKYTJuc3dDVlFYaVQ2eUgtNGpMMGNn0gGiAUFVX3lxTE9BT3djeDM1VkRWdV9DaExSVEJtcjZ1X3VtbXpLclFlQXZCcGtpUnlVbFotU0VRTkJDb2tuVzE3NTM0U1NCa1liMzdNZzMzd0JaVnVEcDhJWWN5dW1zelVwT1lmOExTUWdoWnhWcnFEZ0hXWEVUeFFvc1pfeVVPLTYxQ3laVE1vN01NejB4YkYyRDZCODZVaVFrVmw2akg2bnJ2dw?oc=5",
-              "age_h": 3.0
+              "t": "South Korea's landmark crypto bill stuck in limbo over two major sticking points",
+              "src": "The Block",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb3MwV2hhS0VZdEI2dnp3bEdhbGt3a09KT0NISE1YaWhfS2k4X2V0N3ktR3paU3ZJaWNFV3k0UERKRFV0d3FUUHExVDEtRGNraWlvcEp5MFNEVEVCcEtROV9qVWsxRE9YR3kwM3lTSUtVYXVqa2pPN2czYjd4aDJuSy0tZkxaMVNuUF9sWWVxeVA3T2Qzb3JQaVppT19XeVJPbHByWTFCczlsZw?oc=5",
+              "age_h": 2.9
             },
+            {
+              "t": "Ripple Accelerates XRP Quantum Defense as US Deadline Moves Up 8 Years",
+              "src": "Bitcoin News",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSncwcTdrVkczVjljT1Q3QkdvRlU3cDhWUERzVGhMN1NzSG9LZnZIY0kwcDh1elFqMGZQN1JUQkw3N3ZNWU1Fc2JlS09pZENmcU5oSHBSbFFQWDIyTzVXRkpBbmRraFluVUl5a24xRUF2ZVprN0E5Qzgxc3d2ekcwbjZLQkpVSzhWT0QtX0ZnbEJSNkc3RmZJeVhDQWJYalY0Tksxbm5vQkM?oc=5",
+              "age_h": 3.5
+            }
+          ]
+        },
+        {
+          "key": "ai",
+          "label": "IA / tech",
+          "score": 0.7,
+          "tone_24h": null,
+          "tone_7d": null,
+          "vol_ratio": null,
+          "lex": 0.7,
+          "ai": null,
+          "headlines": [
             {
               "t": "Nvidia Stock and the Chip Export Law: What Changes Friday",
               "src": "FinanceFeeds",
               "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SY1BYNWxxSTdqYnJWNV9vVXZ2b3lYdVZveDBWTVBZRkxSZXpYcGRoQzEyV2tCVDdmbTY1SWRCOTQzSTNUcGNqaF9KenctVVdJVGhyRXpheUl5TDRySExuYThDNll2bWZqbFBhUG9tQUM5UTNtQnBQdDYtZS1SN2M?oc=5",
-              "age_h": 3.2
+              "age_h": 1.1
+            },
+            {
+              "t": "2027: Will the AI IPO wave and a major bubble collapse arrive at the same time?",
+              "src": "WEEX",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2FtWlRhYkxwRmhrRUV5WkY5RnFWeHhyNDJhNWNteG5TcWlnUjlzM1l4em5Wb3BKODdob0VoMGdmUm4xdV83RHh5ajJGYm1nT2VaZlZHWUtTN1U2dThRSU5oX1JLYnlOdnV4SlRrb3AydjNWV1NuTjU0OEJCdnZvX3U2b1M0aWdULXZtZ251cmN1bkZlWEdGVkVyaUlkNXJxNnUyZEt3Nm9YSWpNbW43TTJRQko2WE44Y3B1NExpWVdHSXdER1NxTmQ4OEZuWkZh?oc=5",
+              "age_h": 1.2
+            },
+            {
+              "t": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+              "src": "The Straits Times",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmNRNFgzRGF0TnpNejlDeU5Ncy01dWZfWEwwbWdTbVJrX3BhZkZvVGVhcDd5ZEF6Zzh4V3VYUDNJcEhYOXQ5YkRuU3I3dUhmcVlCYzFVVkVTcEtDX0k4alc1cm1HUEpISk9PZS1DMDBkcnBGcUJkNXh5cXc4SlBUa0p1cmZ4aEYwWWVIdHVGOHJyamlEbkZ6dF9iOWR5Rk5id2ZCQnpTaWNuZjNWUlE?oc=5",
+              "age_h": 1.3
+            },
+            {
+              "t": "Hakeem Jeffries wants a pause on advanced AI. Wrong answer to a real question",
+              "src": "Il Politico Web",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWeVRLdVAzaW95aUw1dF9jYzN2YzdBUy1SbnRDMlNDSmZ5dDVnaDBOWVQ3alN0Ym9LYklzOE9DYzFBdWU0emtCRTdDaU1NdnZNVnhKeVY4N3VIWlQzZ0VqTTFJdzBOMUZETVBVRjVPR2g3TTBvMnUyOEUydW42dw?oc=5",
+              "age_h": 1.3
+            },
+            {
+              "t": "Clearest Sign Yet of a Showdown Between Tech Giants and Congress: Speaker-Designate Calls for Pause in Advanced AI Model Development",
+              "src": "WEEX",
+              "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPMENCazhrOTF1dUNCd284MWs4OTFtREMtN0VmYm5idmZWNVFINC14UjNFMjZjZFk5Z29MS0U1cTFEVXhUTUFzWWdVZzZBM19JRnB1blU3cXY0R0o5TjROb3dGZENLOEdzMG8yT29RXzZfTWlzQWZCeFlBM0NmS3pCTHdwUHJOMFRiX3lyMFlsWVlENXFFWlB0WnNwcWk5WWFMNTFYOUMwTS1lT1pUTjZoSl9jcHlmTTRmOTlreDlqaXNSYnh4c1JpeWJvOGFEczhrTU9kYlNzNXFrR1RBSjV2cGR2NmhqdXRJWE9QNXdsblZxQzJRd0xqUnVYLU55ampvRUZmbFdycnliVUlLTUo5LW56Qy1JQV9R?oc=5",
+              "age_h": 2.4
+            },
+            {
+              "t": "Meta Is Renting Google TPUs—How Many Nvidia Orders Has It Replaced?",
+              "src": "WEEX",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUWRvUUVWSFRnOENyYmllVkRmWFJoanZXYWdDWXdJU2szZkd2b1VjUDhZLXJTWUFzM0luazVuTW54Q09VVzhRay04R09takk1WC0wamN4aHlzdHl1TnRtRVlzVkZLVktiSHpDX1djR1JBcmVfWGhrNEFpZFBLSXg5RXBqdzFLaTByRDUzU0Y2aW9jM1pCNnh2SGprZzVyY0s2M3NOSG9PZ2MwSTAtNktTMEZCWjA3bHkzeXhiSVFoYjA?oc=5",
+              "age_h": 3.0
             }
           ]
         },
         {
           "key": "markets",
           "label": "Marchés / récession",
-          "score": 24.9,
+          "score": 30.5,
           "tone_24h": null,
           "tone_7d": null,
           "vol_ratio": null,
-          "lex": 24.9,
+          "lex": 30.5,
           "ai": null,
           "headlines": [
             {
-              "t": "3 Indian Bank Stocks For Investors Watching Rates And Credit Growth",
-              "src": "Simply Wall St",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV3BVVmV3OG96cVNYV0g0UkxYdThIXzA3NzNfZEJIeUtjaVA5SWN4U05sRWpSekRYeFZER3p1N1Rfdjlwd2lvRmg5Z0x6MnBQZlE2eFR4bl82Y0tjNDBTcHI3QXZ4eGh5RUp5TFhON0w2WnZ3YUR6elZackxwXzVjV0xQZ1RoWDhZN2d5emFFRHdQOVR1T3oxYmUzNXR5NFpjakdVSnpPQmc0MTlrVjhqMnVGYnIxX2w2Zlo0OUxtdllRTy1mMlh4dzdfYU9QN3JSSnc40gHYAUFVX3lxTE5WekZ4SkJIZ214d2h0UmtnR0k2RVJ5U2N5aC12UUt4ZHdfMW9pTnpBYTdBWWllekJsTWM3eld0WWNXQm9mczczNVFTV3M1RURjb0JhOEVudEdiM3hCb1cySlVjREdoRl85R2V1NjhqX1NLWmk2aGh3UjlWV3hsNjd0SWJOWW5Qc3FjYTR6dVhoTEhrek1hVU5aeC02cGxyalhVNGpxXzh0TzRpQnZ2RzZ6OFdUbXkyQ0U2S1pYYWVzTGdQZWkwMUw5SnAxUmdwaWowN1g3Z3FqRw?oc=5",
-              "age_h": 1.7
+              "t": "[Exclusive] “I Took on Debt to Invest Without Realizing It”; Stock Apps Let Users Buy More Than They Have in Cash; Zero Sanctions in 3 Years",
+              "src": "매일경제",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xSDI0TU85d2N6am40cFZRMkpKQUQ1LW9ob0MwT1Z6RVM0dlBvZ3EtSXdHdkxWc1VreVhub1Z1cS11QU9EbzJ6aEV6bEROZDg?oc=5",
+              "age_h": 0.6
             },
             {
-              "t": "Interest Rates, the Dollar, and Fear Drive Gold Prices – Even Pros Can’t Forecast Them",
-              "src": "Money Crashers",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55OUd3N3dYUUxESjZTRmZZTDBzc3FTaEJUT0QyNzBKdG5GNmZ0bXNVY1NHSDlyNXp1X3N0Wmh1amtJbUZyV1BVOVBGZG9oZjBjQTUzRTFySWZMTDhFS3c?oc=5",
-              "age_h": 5.0
+              "t": "Is there still room for further credit expansion in 2027?",
+              "src": "Vietnam.vn",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EREtQOEI3QXkya1NkcnZYUl9tdUprQVctMk5sSm9fSmcwTlRXX0R6amdkVEJSSG8zbl9nUXVUcDlQd3AxVVFfZl9RTUtHVzk0aUhvUnZiMzhIWk9Fcm5PNFZid1gzc3hmMjltOVBaMEJ5Tmc?oc=5",
+              "age_h": 1.4
             },
             {
-              "t": "Punjab & Sind Bank Q3 Update: Total Business Rises 17.42% to ₹2.93 Lakh Crore as Advances Grow 19.58%",
-              "src": "Kotak Neo",
-              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWG9uUm5GcHlqM3VOTGJsTU9CaW5vRV94OEJjcHhfVVV2c2hnU1BFYllYWmV0c2RpbVQ2YXNJTkN1QTRTc3F6NTVHMkhhR3dOZUluVUdrLUZYQWktQUpSd3ZrZG43bzUtWnFselAwVkhfSEtpcTRBZUhwdmZreUl3eElPbkpIaHlmbUduU21CMUxqLWlVdW5scFVKUDdmbmI5Y0pWc0hGUHlqeER6WVlhTWNOVG9Wa2hyUkxiTTAwRHNoYlp2MmpfRi1KTlQtMUVIYXAxTjFRMmhoYlJsQlVtVll2ZU41YXM?oc=5",
-              "age_h": 5.9
+              "t": "Azadian Group - Lower Middle Market Finance",
+              "src": "yespress.io",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rMnQ2ZExjTEtKZ29yRmpqVG9NVzhXbTY4V2NpME1xMEZ5SklIbTgxVUV2NUk3blpYQzJXNnVTSGc5TU1tNG5qNw?oc=5",
+              "age_h": 1.8
             },
             {
-              "t": "China Merchants Bank Shares Gain 0.91% as New Rules Raise the Stakes for Regulated Finance",
-              "src": "JournalArta",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRUpYdGJWUm12dy1MN2R3UlFEQkdCVDRabk5GZUFLeFlNaFJFbXRxZUVUc0prQmd2VGFWc0NYb0hsa0s3aXc5Tk9FUEZpNGFMczdtTFhvV0lCVU1qM0wxN3FMS0FtV1RXeGRzMXpOSUZicGFGTkwtb01fOC1nZHdtSkViTkU2N2l1UXNaSGV5eEozU3d0QmtzV0t4QWJ2SVdkUTQ3Sm5Bai02UjE2dTRIeUJaaGozU19sVDN2TlZodVNRS3BMcXFv?oc=5",
-              "age_h": 6.1
+              "t": "3 Indian Bank Stocks With Retail Credit Exposure In A Higher Rate Cycle",
+              "src": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMzdabnM2Nm82X0JrUDJNYjZwNDFibkpvT2V4YUduMENPRWhDVDJDZFQxNm9YQXQ1MnE4Z3JtYnZPTmFFT3RpR01JUFNLeGp1Vnh6ZU05ZVQxZXlveUFSQ2t0Z1FEZ2RaRTJ2NU51SkNsRWhXUFp1R0d2RmlIbC1PNTkwZDNyNnRldWRUU2NDY19fWGhzd1Vr?oc=5",
+              "age_h": 2.7
             },
             {
-              "t": "Punjab National Bank Q3FY27 Results: Global business up 12.64% YoY",
-              "src": "scanx.trade",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQjk3YlNnMjVPUU5SdW1EMFgzN2NWV2NyeGsyQTFSeTF2YTFsYzVfeEE4YjZ0OUxWT3FRWERray1adTllcTJnRDB0Z3JZZ0p0TGxMcDVNNno0R1BhbWl2ZVl3UjQ2eXNtVWJvQ0ZrcWhkMTVjNnV1R191UUFNTTRGOXNLeFJ5cGJ6QS1aM24zVnprZk5naUZTb3Q0ZktrNHpOVHNFeHBfbWMyQV8zNUJ4aEdkTS1tbnlXUjlqZEVB?oc=5",
-              "age_h": 6.5
+              "t": "Bank Failures And '90% Collapse' In Market Ahead - 'Get Out Of Fiat' - TalkMarkets",
+              "src": "Howl.link",
+              "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1tYWRJYjVqaEtfcGRneG5sN0lKLXpUdFRBbHFZTElVZmF5UEsxRGZpWlVaYTZ6aEZ1QlNR?oc=5",
+              "age_h": 4.0
             },
             {
-              "t": "Capital Small Finance Bank Q3 FY27 Update: Deposits Rise 20.2% to ₹11,933 Crore, Advances Grow 25.1%",
-              "src": "Kotak Neo",
-              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQnJXbC1pN0t5NGIyVEZkdFNHWHM5T2dqVWtGT2N4ZUd4T2gyajZxOUpsVzE1REZXUGllZDhUSTRCT2M1eFZCemp6NGN0NFdXUFM3TFdhR2l5VS1vN3RxUmVRNnl1WE93Wl8wN2RqY2Fob2hsZ2FDSTJJN2tWWFg2SWFGS3NoajNiZ0JnVGFjSWdKMWg3SEExMVJ0dW5PSWtfNVVvdEpIdTg3V3pSZEc4WUx0ZFdXNU1jWkpqckZRN2pYVnlqM2ZKWjBvOFpMRjNDSFBsSTFRVENRYW04QUxPYnloUVB2UQ?oc=5",
-              "age_h": 6.6
+              "t": "Colbeck Capital Management",
+              "src": "yespress.io",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9reWpoLTV3SUtjSHVjMFVaMHR2QkU5YXBRLTJLLVFjc0lHbUFFM1d6c2tZY2FrUU50M0JIS1QzRnhnU0lPaUMyVHhiV0lUdTc4dGRnX3lsMUJ1QQ?oc=5",
+              "age_h": 4.4
             }
           ]
         }
       ],
       "lex_history": {
         "trump": [
-          1.0,
           1.5,
           0.5,
           1.875,
@@ -2286,10 +2285,10 @@
           2.875,
           3.0,
           2.875,
-          2.5
+          2.5,
+          1.875
         ],
         "russia": [
-          2.125,
           2.375,
           2.375,
           1.375,
@@ -2456,10 +2455,10 @@
           1.75,
           2.25,
           2.25,
-          2.25
+          2.25,
+          1.125
         ],
         "china": [
-          0.625,
           0.25,
           0.375,
           0.625,
@@ -2626,10 +2625,10 @@
           1.375,
           1.5,
           1.625,
-          2.0
+          2.0,
+          1.5
         ],
         "mideast": [
-          1.5,
           1.5,
           2.125,
           0.375,
@@ -2796,7 +2795,8 @@
           2.375,
           3.5,
           2.25,
-          2.125
+          2.125,
+          2.875
         ],
         "fed": [
           0.0,
@@ -2969,7 +2969,6 @@
           0.0
         ],
         "crypto": [
-          0.75,
           0.0,
           0.375,
           0.375,
@@ -3136,10 +3135,10 @@
           0.0,
           0.125,
           0.0,
-          0.75
+          0.75,
+          0.25
         ],
         "ai": [
-          4.0,
           1.0,
           1.0,
           0.875,
@@ -3306,10 +3305,10 @@
           0.25,
           0.0,
           0.0,
-          0.0
+          0.0,
+          0.5
         ],
         "markets": [
-          1.375,
           2.375,
           1.75,
           1.25,
@@ -3476,20 +3475,21 @@
           1.0,
           1.5,
           2.5,
-          1.875
+          1.875,
+          2.0
         ]
       }
     }
   },
   "prices": {
-    "xrp": 0.748,
-    "btc": 48878.2
+    "xrp": 0.7206,
+    "btc": 47132.0
   },
   "buy_zone": {
     "high": 1.12,
     "low": 0.9,
-    "dist_to_high_pct": 49.7,
-    "dist_to_low_pct": 20.3,
+    "dist_to_high_pct": 55.4,
+    "dist_to_low_pct": 24.9,
     "in_zone": false
   },
   "sources": {
@@ -5156,8 +5156,23 @@
         "events": 0.0,
         "news": 45.9
       }
+    },
+    {
+      "d": "2027-01-02",
+      "s": 42.9,
+      "p": 0.7206,
+      "c": {
+        "trend": 87.2,
+        "momentum": 31.6,
+        "leverage": 59.0,
+        "volatility": 17.7,
+        "liquidity": 7.2,
+        "sentiment": 88.0,
+        "events": 0.0,
+        "news": 26.0
+      }
     }
   ],
-  "delta_prev_run": -0.7,
-  "delta_24h": 2.7
+  "delta_prev_run": 1.6,
+  "delta_24h": 1.6
 }
